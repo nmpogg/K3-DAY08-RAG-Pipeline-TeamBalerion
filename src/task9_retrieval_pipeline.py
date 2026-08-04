@@ -77,33 +77,42 @@ def retrieve(
             'source': str  # 'hybrid' hoặc 'pageindex'
         }
     """
-    # TODO: Implement full retrieval pipeline
-    #
     # Step 1: Song song chạy semantic + lexical
-    # dense_results = semantic_search(query, top_k=top_k * 2)
-    # sparse_results = lexical_search(query, top_k=top_k * 2)
-    #
-    # Step 2: Merge bằng RRF
-    # merged = rerank_rrf([dense_results, sparse_results], top_k=top_k * 2)
-    # for item in merged:
-    #     item["source"] = "hybrid"
-    #
+    # Lấy top_k * 2 để có dư dả candidate cho reranking
+    fetch_k = top_k * 2
+    dense_results = semantic_search(query, top_k=fetch_k)
+    sparse_results = lexical_search(query, top_k=fetch_k)
+
+    # Step 2: Hợp nhất (Merge) bằng RRF
+    # rerank_rrf nhận list các danh sách kết quả và gộp lại
+    merged = rerank_rrf([dense_results, sparse_results], top_k=fetch_k)
+    for item in merged:
+        item["source"] = "hybrid"
+
     # Step 3: Rerank
-    # if use_reranking and merged:
-    #     final_results = rerank(query, merged, top_k=top_k, method=RERANK_METHOD)
-    # else:
-    #     final_results = merged[:top_k]
-    #
-    # Step 4: Check threshold DÙNG ĐIỂM COSINE GỐC (dense_results), KHÔNG PHẢI RRF
-    # best_score = dense_results[0]["score"] if dense_results else 0.0
-    # if best_score < score_threshold:
-    #     print(f"  ⚠ Semantic best score ({best_score:.3f}) < threshold ({score_threshold})")
-    #     fallback = pageindex_search(query, top_k=top_k)
-    #     if fallback:
-    #         return fallback
-    #
-    # return final_results[:top_k]
-    raise NotImplementedError("Implement retrieve")
+    if use_reranking and merged:
+        # Mặc định gọi RERANK_METHOD (đã thiết lập 'cross_encoder' hay 'rrf')
+        # Gọi thẳng rerank từ task7
+        final_results = rerank(query, merged, top_k=top_k, method=RERANK_METHOD)
+    else:
+        final_results = merged[:top_k]
+
+    # Step 4: Fallback logic - ĐÁNH GIÁ THEO ĐIỂM DENSE (COSINE) GỐC
+    # Tại sao không dùng best_score = final_results[0]["score"]?
+    # Vì nếu use_reranking=True và method=RRF, điểm đó đã bị biến dạng thành 1/61 (~0.016)
+    # nên so với score_threshold (vd 0.3) thì luôn bé hơn, dẫn đến TẤT CẢ các câu
+    # đều bị rơi vào fallback PageIndex.
+    best_dense_score = dense_results[0]["score"] if dense_results else 0.0
+
+    if best_dense_score < score_threshold:
+        print(f"  ⚠ Semantic best score ({best_dense_score:.3f}) < threshold ({score_threshold}). Falling back to PageIndex...")
+        fallback = pageindex_search(query, top_k=top_k)
+        if fallback:
+            return fallback
+        # Nếu fallback cũng không ra gì, đành trả về kết quả hybrid rác
+        print("  ⚠ PageIndex fallback returned empty, returning hybrid results.")
+
+    return final_results[:top_k]
 
 
 if __name__ == "__main__":
