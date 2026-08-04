@@ -13,24 +13,16 @@ QUY ĐỊNH CHUNG
 Điều 2. Khái niệm Học bổng là khoản kinh phí mà học sinh, sinh viên được nhận thông qua đầu mối ĐHQGHN hoặc đơn vị thành viên, đơn vị trực thuộc của ĐHQGHN (gọi chung là đơn vị) xét, cấp nhằm hỗ trợ chi phí sinh hoạt, học tập, nghiên cứu tại ĐHQGHN.
 
 Điều 3. Mục đích
-1. Khích lệ, động viên học sinh, sinh viên phấn đấu đạt thành tích cao
+1. Khích lệ, động viên học sinh, sinh viên phấn đấu đạt thành tích cao trong học tập, rèn luyện, nghiên cứu khoa học.
 
-trong học tập, rèn luyện, nghiên cứu khoa học.
-
-2. Ưu tiên, đầu tư, tạo điều kiện cho học sinh, sinh viên thuộc diện được xét,
-
-cấp học bổng đạt kết quả học tập, rèn luyện, nghiên cứu xuất sắc.
+2. Ưu tiên, đầu tư, tạo điều kiện cho học sinh, sinh viên thuộc diện được xét, cấp học bổng đạt kết quả học tập, rèn luyện, nghiên cứu xuất sắc.
 
 3. Khuyến khích, thu hút học sinh, sinh viên giỏi tham gia các chương trình đào tạo của ĐHQGHN, góp phần nâng cao chất lượng các chương trình đào tạo, khẳng định uy tín, vị thế của đơn vị đào tạo và ĐHQGHN.
 
 Điều 4. Yêu cầu chung
 1. Bảo đảm khách quan, công khai, công bằng, đúng đối tượng.
 2. Bảo đảm thực hiện đúng quy trình, quy định trong công tác xét, cấp học bổng.
-3. Bảo đảm cấp đúng, đủ và sử dụng học bổng theo yêu cầu, mục đích của
-
-nhà tài trợ/đơn vị cấp học bổng và định hướng cấp học bổng của ĐHQGHN.
-
-46180710Số: 4618/QĐ-ĐHQGHNThời gian ký: 2024-10-07T13:58:39+07:00
+3. Bảo đảm cấp đúng, đủ và sử dụng học bổng theo yêu cầu, mục đích của nhà tài trợ/đơn vị cấp học bổng và định hướng cấp học bổng của ĐHQGHN.
 
 4. Tăng cường tính liên thông trong quản lý, sử dụng học bổng tại ĐHQGHN, thực hiện chế độ thông báo, phối hợp chặt chẽ giữa ĐHQGHN với các đơn vị trong việc cấp học bổng từ các nguồn kinh phí khác nhau.
 
@@ -39,9 +31,7 @@ HỌC BỔNG KHUYẾN KHÍCH HỌC TẬP, HỌC BỔNG CHÍNH SÁCH
 Chương II
 
 Điều 5. Học bổng khuyến khích học tập (KKHT)
-1. Học bổng cho học sinh trường trung học phổ thông (THPT) chuyên 1.1. Đối tượng và tiêu chí a) Đối tượng: Học sinh trường THPT chuyên thuộc các đơn vị đào tạo
-
-trong ĐHQGHN
+1. Học bổng cho học sinh trường trung học phổ thông (THPT) chuyên 1.1. Đối tượng và tiêu chí a) Đối tượng: Học sinh trường THPT chuyên thuộc các đơn vị đào tạo trong ĐHQGHN
 
 b) Tiêu chí: Có học lực đạt từ loại giỏi trở lên, hạnh kiểm đạt từ loại tốt trở lên trong học kỳ xét cấp học bổng và đạt được một trong các tiêu chuẩn sau: Điểm môn chuyên của học kỳ xét cấp học bổng phải đạt từ 8,5 trở lên hoặc đạt một trong các giải từ khuyến khích trở lên trong các kỳ thi học sinh giỏi cấp ĐHQGHN, quốc gia, khu vực, quốc tế của năm đó.
 
@@ -69,9 +59,7 @@ c) Học bổng loại xuất sắc: Dành cho sinh viên có điểm trung bìn
 
 d) Điểm trung bình chung học tập và điểm rèn luyện quy định tại các điểm a, b và c khoản này được xác định theo quy định hiện hành của ĐHQGHN; trong đó điểm trung bình chung học tập để xét học bổng cho sinh viên được tính từ điểm thi, kiểm tra hết môn học lần thứ nhất.
 
-3.3. Nguồn học bổng: Học bổng KKHT được bố trí tối thiểu 8% nguồn
-
-thu học phí.
+3.3. Nguồn học bổng: Học bổng KKHT được bố trí tối thiểu 8% nguồn thu học phí.
 
 3.4. Trình tự xét, cấp học bổng: a) Hiệu trưởng căn cứ vào nguồn học bổng khuyến khích học tập xác định số lượng suất học bổng cho từng khóa học, ngành học. Trong trường hợp số lượng sinh viên thuộc diện được xét, cấp học bổng nhiều hơn số suất học bổng thì việc xét, cấp học bổng do Hiệu trưởng quyết định;
 
@@ -83,9 +71,7 @@ d) Riêng học kỳ cuối cùng của khóa học, đơn vị căn cứ vào k
 
 e) Sinh viên thuộc diện hưởng học bổng chính sách, trợ cấp xã hội, chính sách ưu đãi theo quy định hiện hành của nhà nước thì vẫn được xét, cấp học bổng KKHT.
 
-Điều 6. Học bổng cho sinh viên hệ đào tạo tài năng, hệ đào tạo chất
-
-lượng cao và một số chương trình đào tạo đặc thù khác của ĐHQGHN
+Điều 6. Học bổng cho sinh viên hệ đào tạo tài năng, hệ đào tạo chất lượng cao và một số chương trình đào tạo đặc thù khác của ĐHQGHN
 
 Sinh viên theo học hệ đào tạo tài năng, hệ đào tạo chất lượng cao và một số chương trình đào tạo đặc thù khác của ĐHQGHN đạt kết quả học tập, rèn luyện tốt được đơn vị đào tạo xét, cấp học bổng với định mức căn cứ theo các văn bản hướng dẫn, đề án, nhiệm vụ đào tạo đặc thù đã được ĐHQGHN phê duyệt và trên cơ sở điều kiện thực tiễn của đơn vị đào tạo.
 
@@ -104,17 +90,13 @@ c) Số suất học bổng: Tối thiểu 05 suất/ngành/khóa học. Số su
 
 d) Mức học bổng: Gồm miễn học phí và bố trí chỗ ở trong ký túc xá cho cả khóa học (4 năm học), hỗ trợ sinh hoạt phí tối thiểu 2 triệu đồng/tháng trong năm thứ nhất và các năm tiếp theo nếu duy trì được học lực loại giỏi trở lên.
 
-đ) Nguồn học bổng: Học bổng cho các ngành khoa học cơ bản được bố trí
-
-từ nguồn thu hợp pháp của đơn vị đào tạo.
+đ) Nguồn học bổng: Học bổng cho các ngành khoa học cơ bản được bố trí từ nguồn thu hợp pháp của đơn vị đào tạo.
 
 e) Sinh viên được cấp học bổng có cơ hội tham gia chương trình Ươm tạo nhà khoa học, được phân công nhà khoa học đỡ đầu, tham gia nghiên cứu khoa học, hoạt động ngoại khóa, trải nghiệm thực tế trong suốt quá trình học.
 
 g) Tiêu chí xét cấp lần đầu và điều kiện cấp duy trì, quy trình, cách thức thực hiện hàng năm do người đứng đầu đơn vị đào tạo có các ngành khoa học cơ bản thuộc diện triển khai chương trình học bổng quy định cụ thể.
 
-Điều 8. Học bổng chính sách Thực hiện theo Điều 9, Nghị định số 84/2020/NĐ-CP ngày 17/7/2020 của
-
-Chính phủ Quy định chi tiết một số điều của Luật Giáo dục.
+Điều 8. Học bổng chính sách Thực hiện theo Điều 9, Nghị định số 84/2020/NĐ-CP ngày 17/7/2020 của Chính phủ Quy định chi tiết một số điều của Luật Giáo dục.
 
 Chương III HỌC BỔNG TÀI TRỢ CỦA ĐỐI TÁC
 
@@ -129,9 +111,7 @@ Học sinh, sinh viên đã được nhận học bổng khuyến khích học t
 
 2. Trên cơ sở danh sách nguồn cấp học bổng và kế hoạch cấp học bổng, các đơn vị xây dựng kế hoạch phân bổ học bổng cho học sinh, sinh viên và thông báo công khai tại đơn vị.
 
-3. Học sinh, sinh viên đủ điều kiện, có nguyện vọng, có thể làm hồ sơ
-
-đăng ký xét, cấp học bổng theo hướng dẫn.
+3. Học sinh, sinh viên đủ điều kiện, có nguyện vọng, có thể làm hồ sơ đăng ký xét, cấp học bổng theo hướng dẫn.
 
 4. Căn cứ hồ sơ đăng ký của học sinh, sinh viên và nội dung chương trình học bổng, Hội đồng xét cấp học bổng lựa chọn học sinh, sinh viên và đề cử tới tổ chức, cá nhân cấp học bổng.
 
@@ -139,33 +119,23 @@ Học sinh, sinh viên đã được nhận học bổng khuyến khích học t
 
 6. Đối với những học bổng do ĐHQGHN quản lý, trên cơ sở thống nhất với tổ chức, cá nhân cấp học bổng, ĐHQGHN chỉ đạo tổ chức trao học bổng tại ĐHQGHN hoặc đơn vị. Đối với những học bổng do đơn vị quản lý, đơn vị chủ động tổ chức trao học bổng và mời đại diện ĐHQGHN/Ban Chính trị và Công tác học sinh sinh viên tham dự.
 
-7. ĐHQGHN cập nhật các thông tin liên quan đến các loại học bổng lên
-
-trang thông tin điện tử của ĐHQGHN.
+7. ĐHQGHN cập nhật các thông tin liên quan đến các loại học bổng lên trang thông tin điện tử của ĐHQGHN.
 
 8. Các đơn vị báo cáo ĐHQGHN (qua Ban Chính trị và Công tác học sinh sinh viên) bằng văn bản về những thông tin liên quan tới công tác xét, cấp các chương trình học bổng do đơn vị quản lý trong năm học trước ngày 30 tháng 6 hàng năm.
 
 Điều 12. Học bổng từ chương trình liên kết đào tạo
-1. Học bổng liên kết đào tạo là học bổng có được từ nguồn thu của
+1. Học bổng liên kết đào tạo là học bổng có được từ nguồn thu của chương trình liên kết đào tạo hoặc nguồn tài trợ của phía đối tác.
 
-chương trình liên kết đào tạo hoặc nguồn tài trợ của phía đối tác.
-
-2. Đối tượng, tiêu chí và mức học bổng được xác định căn cứ theo từng
-
-chương trình học bổng của đơn vị cấp học bổng.
+2. Đối tượng, tiêu chí và mức học bổng được xác định căn cứ theo từng chương trình học bổng của đơn vị cấp học bổng.
 
 3. Quy trình xét, cấp học bổng
 
-a) Thông báo công khai số lượng, tiêu chí, mức học bổng và thông tin liên
-
-quan lên trang thông tin điện tử và qua các kênh thông tin khác của đơn vị.
+a) Thông báo công khai số lượng, tiêu chí, mức học bổng và thông tin liên quan lên trang thông tin điện tử và qua các kênh thông tin khác của đơn vị.
 
 b) Thành lập Hội đồng xét, cấp học bổng. Căn cứ vào tiêu chí xét chọn học bổng, Hội đồng xét công khai và thông báo danh sách học sinh, sinh viên được cấp học bổng.
 
 c) Ban hành quyết định và tổ chức trao học bổng. Điều 13. Học bổng Chính phủ hoặc học bổng theo Hiệp định
-1. Đối tượng, tiêu chí và mức học bổng được xác định căn cứ theo từng
-
-chương trình học bổng của đơn vị cấp học bổng.
+1. Đối tượng, tiêu chí và mức học bổng được xác định căn cứ theo từng chương trình học bổng của đơn vị cấp học bổng.
 
 2. Quy trình xét, cấp học bổng a) ĐHQGHN thông báo đến đơn vị thông tin liên quan đến các loại học bổng Chính phủ hoặc học bổng theo Hiệp định (đối tượng, chỉ tiêu, tiêu chí xét chọn...) do ĐHQGHN quản lý.
 
@@ -175,19 +145,13 @@ c) Căn cứ vào yêu cầu của từng loại học bổng, đơn vị tổ c
 
 d) Đơn vị gửi ĐHQGHN danh sách học sinh, sinh viên đủ điều kiện nhận học bổng Chính phủ hoặc học bổng theo Hiệp định do ĐHQGHN quản lý để ĐHQGHN xem xét quyết định đề cử xét, cấp học bổng. Đơn vị ra quyết định đề cử xét, cấp đối với học bổng do đơn vị quản lý.
 
-đ) Đơn vị thông báo tới học sinh, sinh viên đủ điều kiện nhận học bổng và
+đ) Đơn vị thông báo tới học sinh, sinh viên đủ điều kiện nhận học bổng và làm thủ tục cần thiết theo đúng quy định hiện hành.
 
-làm thủ tục cần thiết theo đúng quy định hiện hành.
-
-Điều 14. Học bổng cho nghiên cứu sinh và thực tập sinh sau tiến sĩ có
-
-năng lực nghiên cứu xuất sắc
+Điều 14. Học bổng cho nghiên cứu sinh và thực tập sinh sau tiến sĩ có năng lực nghiên cứu xuất sắc
 
 Chương trình học bổng nhằm thu hút, khuyến khích người học có thành tích, năng lực nghiên cứu tham gia các chương trình đào tạo tiến sĩ, thực tập sau tiến sĩ của ĐHQGHN; góp phần nâng cao chất lượng đào tạo, nghiên cứu khoa học của các nghiên cứu sinh, thực tập sinh trong các chương trình đào tạo tiến sĩ, thực tập sau tiến sĩ; nâng cao chất lượng, hiệu quả các hoạt động nghiên cứu khoa học - công nghệ của ĐHQGHN và tăng cường đào tạo nguồn nhân lực khoa học trình độ cao phục vụ phát triển kinh tế - xã hội, hướng tới hội nhập quốc tế.
 
-Nội dung, các bước triển khai thực hiện theo văn bản Quy định riêng do
-
-Giám đốc ĐHQGHN ký ban hành.
+Nội dung, các bước triển khai thực hiện theo văn bản Quy định riêng do Giám đốc ĐHQGHN ký ban hành.
 
 Chương IV TRÁCH NHIỆM CỦA CÁC ĐƠN VỊ, TỔ CHỨC, CÁ NHÂN TRONG CÔNG TÁC QUẢN LÝ VÀ SỬ DỤNG HỌC BỔNG
 
@@ -219,20 +183,14 @@ Chương IV TRÁCH NHIỆM CỦA CÁC ĐƠN VỊ, TỔ CHỨC, CÁ NHÂN TRONG C
 
 7. Các đơn vị đào tạo triển khai chương trình học bổng cho các ngành khoa học cơ bản quy định cụ thể về tiêu chí xét cấp lần đầu và điều kiện cấp duy trì, quy trình, cách thức thực hiện hàng năm; phân công nhà khoa học đỡ đầu cho sinh viên trong quá trình học tập; truyền thông về chương trình học bổng; hợp tác với các trường trung học phổ thông để phát hiện và thu hút học sinh giỏi quan tâm đến khoa học cơ bản tham gia chương trình; thông báo kết quả xét học bổng trước thời điểm học sinh phải quyết định lựa chọn ngành học và trường học theo quy định của Bộ Giáo dục và Đào tạo và của ĐHQGHN.
 
-8. Quản lý hồ sơ cấp học bổng hàng năm và báo cáo tình hình thực hiện
-
-xét, cấp học bổng về ĐHQGHN trước ngày 30 tháng 6 hàng năm.
+8. Quản lý hồ sơ cấp học bổng hàng năm và báo cáo tình hình thực hiện xét, cấp học bổng về ĐHQGHN trước ngày 30 tháng 6 hàng năm.
 
 9. Phối hợp tổ chức trao các chương trình học bổng do ĐHQGHN quản lý. Điều 17. Trách nhiệm của học sinh, sinh viên
-1. Trung thực khi cung cấp thông tin, hồ sơ đăng ký tham gia chương
-
-trình học bổng.
+1. Trung thực khi cung cấp thông tin, hồ sơ đăng ký tham gia chương trình học bổng.
 
 2. Sử dụng học bổng được cấp theo đúng mục đích, yêu cầu của ĐHQGHN cũng như của đối tác tài trợ học bổng để phục vụ học tập, nghiên cứu và trang trải chi phí sinh hoạt của bản thân.
 
-3. Tích cực phấn đấu học tập và rèn luyện tốt, đáp ứng các tiêu chuẩn mà
-
-chương trình học bổng yêu cầu.
+3. Tích cực phấn đấu học tập và rèn luyện tốt, đáp ứng các tiêu chuẩn mà chương trình học bổng yêu cầu.
 
 4. Các cá nhân không thực hiện tốt trách nhiệm nêu trên đây sẽ bị thu hồi học bổng đã được cấp hoặc không được đưa vào diện xét, cấp học bổng trong các lần tiếp theo.
 
