@@ -1,10 +1,4 @@
-ĐẠI HỌC QUỐC GIA HÀ NÔI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
-TRƯỜNG ĐẠI HỌC CÔNG NGHỆ Độc lập - Tự do - Hạnh phúc
-THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026
-Hình thức đào tạo: Chính quy
-(Ban hành kèm theo Quyết định số: 6 5 9 /QĐ-ĐHCN ngày 0 1 tháng 4 năm 2026
-của Hiệu trưởng Trường Đại học Công nghệ)
-I. THÔNG TIN CHUNG
+ĐẠI HỌC QUỐC GIA HÀ NÔI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM TRƯỜNG ĐẠI HỌC CÔNG NGHỆ Độc lập - Tự do - Hạnh phúc THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 Hình thức đào tạo: Chính quy (Ban hành kèm theo Quyết định số: 6 5 9 /QĐ-ĐHCN ngày 0 1 tháng 4 năm 2026 của Hiệu trưởng Trường Đại học Công nghệ) I. THÔNG TIN CHUNG
 1. Tên cơ sở đào tạo: Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội
 2. Mã cơ sở đào tạo trong tuyển sinh: QHI
 3. Địa chỉ các trụ sở:
@@ -13,30 +7,16 @@ I. THÔNG TIN CHUNG
 - Trang thông tin chung: https://uet.vnu.edu.vn
 - Trang thông tin tuyển sinh: https://tuyensinh.uet.vnu.edu.vn
 - Địa chỉ trang mạng xã hội: https://www.facebook.com/UET.VNUH
-5. Địa chỉ công khai quy chế tuyển sinh: https://tuyensinh.uet.vnu.edu.vn/tin-tuyen-sinh/quy-
-che-tuyen-sinh-dai-hoc-chinh-quy-tai-dhqghn-2/
+5. Địa chỉ công khai quy chế tuyển sinh: https://tuyensinh.uet.vnu.edu.vn/tin-tuyen-sinh/quy- che-tuyen-sinh-dai-hoc-chinh-quy-tai-dhqghn-2/
 6. Số điện thoại liên hệ tuyển sinh: 024 37 547 865 (trong giờ hành chính)
-7. Địa chỉ công khai các thông tin về hoạt động của cơ sở đào tạo: https://uet.vnu.edu.vn
-gồm đầy đủ chương trình đào tạo, đội ngũ giảng viên, cán bộ quản lý; cơ sở vật chất; quy mô
-đào tạo; tỷ lệ sinh viên có việc làm; kế hoạch tuyển sinh, phương thức, trình độ đào tạo
-ngành, ...).
-II. TUYỂN SINH ĐÀO TẠO ĐẠI HỌC
-1. Đối tượng, điều kiện dự tuyển
-a) Đối tượng dự tuyển được xác định tại thời điểm xét tuyển (trước khi công bố kết quả
-xét tuyển chính thức) bao gồm:
-- Người đã được công nhận tốt nghiệp THPT, trung học nghề của Việt Nam hoặc của
-nước ngoài được công nhận trình độ tương đương với THPT, trung học nghề của Việt Nam
-do các đơn vị chức năng xác định;
-- Người đã có bằng tốt nghiệp trung cấp ngành nghề thuộc cùng nhóm ngành dự tuyển
-và đã hoàn thành đủ yêu cầu khối lượng kiến thức văn hóa cấp THPT theo quy định của pháp
-luật;
-b) Đối tượng dự tuyển quy định tại khoản a mục này phải đáp ứng các điều kiện sau:
+7. Địa chỉ công khai các thông tin về hoạt động của cơ sở đào tạo: https://uet.vnu.edu.vn gồm đầy đủ chương trình đào tạo, đội ngũ giảng viên, cán bộ quản lý; cơ sở vật chất; quy mô đào tạo; tỷ lệ sinh viên có việc làm; kế hoạch tuyển sinh, phương thức, trình độ đào tạo ngành, ...). II. TUYỂN SINH ĐÀO TẠO ĐẠI HỌC
+1. Đối tượng, điều kiện dự tuyển a) Đối tượng dự tuyển được xác định tại thời điểm xét tuyển (trước khi công bố kết quả xét tuyển chính thức) bao gồm:
+- Người đã được công nhận tốt nghiệp THPT, trung học nghề của Việt Nam hoặc của nước ngoài được công nhận trình độ tương đương với THPT, trung học nghề của Việt Nam do các đơn vị chức năng xác định;
+- Người đã có bằng tốt nghiệp trung cấp ngành nghề thuộc cùng nhóm ngành dự tuyển và đã hoàn thành đủ yêu cầu khối lượng kiến thức văn hóa cấp THPT theo quy định của pháp luật; b) Đối tượng dự tuyển quy định tại khoản a mục này phải đáp ứng các điều kiện sau:
 - Đạt ngưỡng đầu vào theo quy định;
 - Có đủ sức khoẻ để học tập theo quy định hiện hành;
 - Có đủ thông tin cá nhân, hồ sơ dự tuyển theo quy định.
-- Đối với thí sinh là người khuyết tật ảnh hưởng đến khả năng học tập, Nhà trường căn
-cứ tình hình cụ thể để xem xét, quyết định ngành đào tạo phù hợp với tình trạng sức khỏe
-của thí sinh.
+- Đối với thí sinh là người khuyết tật ảnh hưởng đến khả năng học tập, Nhà trường căn cứ tình hình cụ thể để xem xét, quyết định ngành đào tạo phù hợp với tình trạng sức khỏe của thí sinh.
 
 2. Mô tả phương thức tuyển sinh và nguồn tuyển
 2.1. Nguồn tuyển
@@ -145,8 +125,7 @@ bảo đảm chất lượng đầu vào.
 3.3. Điểm trúng tuyển: được Trường ĐHCN xác định đối với từng ngành xét tuyển theo
 thang điểm 30.
 
-4. Số lượng tuyển sinh
-Tổng số lượng tuyển sinh: 4020. Mã trường: QHI. Địa điểm đào tạo: Hòa Lạc, Thạch Thất, Hà Nội.
+4. Số lượng tuyển sinh Tổng số lượng tuyển sinh: 4020. Mã trường: QHI. Địa điểm đào tạo: Hòa Lạc, Thạch Thất, Hà Nội.
 
 Bảng chỉ tiêu tuyển sinh đại học chính quy năm 2026
 | TT | Mã xét tuyển | Tên ngành xét tuyển | Mã ngành | Tên nhóm ngành | Số lượng tuyển sinh |
@@ -199,89 +178,22 @@ Các dòng dưới đây lặp lại dữ liệu bảng theo từng mã xét tuy
 - Mã xét tuyển CN20: ngành Khoa học dữ liệu (Chương trình Khoa học và Kỹ thuật dữ liệu); mã ngành 7460108; nhóm ngành Toán học; chỉ tiêu tuyển sinh năm 2026 là 120; phương thức tuyển sinh gồm xét tuyển thẳng, HSA, SAT và THPT; tổ hợp THPT: A00, A01, X06.
 - Mã xét tuyển CN21: ngành Công nghệ sinh học (Chương trình Công nghệ kỹ thuật sinh học); mã ngành 7420201; nhóm ngành Sinh học ứng dụng; chỉ tiêu tuyển sinh năm 2026 là 60; phương thức tuyển sinh gồm xét tuyển thẳng, HSA, SAT và THPT; tổ hợp THPT: A00, A01, X06; riêng CN10 và CN21 thêm A02.
 
-(-) * Chương trình đào tạo thí điểm.
-(-) Tổ hợp xét tuyển được hiểu là tổ hợp môn xét tuyển kết quả điểm thi THPT năm 2026, bao gồm cả diện thí sinh sử dụng chứng chỉ tiếng Anh để thay thế môn tiếng Anh trong tổ hợp xét tuyển.
-❖ A00 - Toán, Lý, Hóa; A01 - Toán, Lý, Anh; X06 - Toán, Lý, Tin; A02 - Toán - Lý - Sinh.
-(-) Số lượng tuyển sinh theo phương thức và theo từng ngành có thể được điều chỉnh để phù hợp với thực tế nguồn tuyển, nhưng không làm ảnh hưởng đến quyền lợi của thí sinh dự tuyển, không thay đổi tổng số lượng tuyển sinh của Nhà trường và không vượt quá năng lực đào tạo của từng ngành.
+(-) * Chương trình đào tạo thí điểm. (-) Tổ hợp xét tuyển được hiểu là tổ hợp môn xét tuyển kết quả điểm thi THPT năm 2026, bao gồm cả diện thí sinh sử dụng chứng chỉ tiếng Anh để thay thế môn tiếng Anh trong tổ hợp xét tuyển. ❖ A00 - Toán, Lý, Hóa; A01 - Toán, Lý, Anh; X06 - Toán, Lý, Tin; A02 - Toán - Lý - Sinh. (-) Số lượng tuyển sinh theo phương thức và theo từng ngành có thể được điều chỉnh để phù hợp với thực tế nguồn tuyển, nhưng không làm ảnh hưởng đến quyền lợi của thí sinh dự tuyển, không thay đổi tổng số lượng tuyển sinh của Nhà trường và không vượt quá năng lực đào tạo của từng ngành.
 
-5. Các thông tin cần thiết khác để thí sinh dự tuyển vào Trường ĐHCN
-5.1. Các điều kiện phụ sử dụng trong xét tuyển:
+5. Các thông tin cần thiết khác để thí sinh dự tuyển vào Trường ĐHCN 5.1. Các điều kiện phụ sử dụng trong xét tuyển:
 - Trường ĐHCN không tổ chức sơ tuyển;
-- Trong xét tuyển: Trường ĐHCN không áp dụng thêm tiêu chí phụ, ngoài các
-quy định trong Quy chế tuyển sinh và hướng dẫn trong công tác xét tuyển, xử lý
-nguyện vọng của Bộ GD&ĐT.
-5.2. Điểm cộng:
-- Tổng điểm cộng bao gồm điểm thưởng, điểm xét thưởng, điểm khuyến khích
-không vượt quá 10% điểm tối đa của thang điểm xét tuyển;
-- Mỗi thí sinh đều có cơ hội đạt mức điểm tối đa theo thang điểm xét 30 và bảo đảm
-không có thí sinh có điểm xét vượt quá mức điểm 30 điểm (bao gồm cả điểm cộng
-và điểm ưu tiên quy định tại Điều 7 của Quy chế tuyển sinh đại học của Bộ
-GD&ĐT).
-5.3. Tiêu chí phân ngành, chương trình đào tạo đối với các mã tuyển sinh theo nhóm
-ngành: Trường ĐHCN tuyển sinh theo từng ngành; mỗi ngành tương ứng với một
-chương trình đào tạo và một mã tuyển sinh. Thí sinh trúng tuyển vào ngành nào sẽ
-theo học chương trình đào tạo của ngành đó.
-5.4. Điều chuyển linh hoạt số lượng tuyển sinh:
-Số lượng tuyển sinh theo từng phương thức và từng ngành có thể được điều chỉnh
-phù hợp với thực tế nguồn tuyển, bảo đảm không làm ảnh hưởng đến quyền lợi của
-thí sinh, không thay đổi tổng số lượng tuyển sinh của Nhà trường và không vượt
-quá năng lực đào tạo của từng ngành
-6. Tổ chức tuyển sinh
-6.1. Trường ĐHCN xét tuyển theo kế hoạch tuyển sinh chung năm 2026 của Bộ
-GD&ĐT và của ĐHQGHN.
-6.2. Hình thức tuyển sinh: trực tuyến/online, cụ thể:
-a) Với xét tuyển bằng kết quả thi tốt nghiệp THPT: Thí sinh đăng ký nguyện vọng xét
-tuyển trên hệ thống và theo kế hoạch chung của Bộ GD&ĐT (từ ngày 2/7/2026 đến
-17h00 ngày 14/7/2026).
-b) Với xét tuyển thẳng, dự bị dân tộc: nộp hồ sơ về Trường ĐHCN trước 17 giờ ngày
-20/6/2026. Thí sinh đã trúng tuyển theo kế hoạch xét tuyển thẳng thực hiện đăng ký
-nguyện vọng trên Hệ thống theo kế hoạch chung của Bộ GD&ĐT để lựa chọn
-chương trình đào tạo đã trúng tuyển thẳng hoặc đăng ký nguyện vọng xét tuyển
-khác.
-Thí sinh trúng tuyển thẳng lưu ý: Trường ĐHCN không yêu cầu thí sinh cam kết
-nhập học dưới mọi hình thức hoặc xác nhận nhập học sớm hơn lịch trình theo kế
-hoạch chung của ĐHQGHN và của Trường.
-c) Với xét tuyển bằng HSA, SAT và diện cộng điểm, diện dùng chứng chỉ tiếng Anh
-quốc tế IELTS/TOEFL iBT quy đổi thành điểm môn tiếng Anh trong tổ hợp xét
-tuyển: Thí sinh khai báo và nộp minh chứng xét tuyển trên hệ thống của Trường
+- Trong xét tuyển: Trường ĐHCN không áp dụng thêm tiêu chí phụ, ngoài các quy định trong Quy chế tuyển sinh và hướng dẫn trong công tác xét tuyển, xử lý nguyện vọng của Bộ GD&ĐT. 5.2. Điểm cộng:
+- Tổng điểm cộng bao gồm điểm thưởng, điểm xét thưởng, điểm khuyến khích không vượt quá 10% điểm tối đa của thang điểm xét tuyển;
+- Mỗi thí sinh đều có cơ hội đạt mức điểm tối đa theo thang điểm xét 30 và bảo đảm không có thí sinh có điểm xét vượt quá mức điểm 30 điểm (bao gồm cả điểm cộng và điểm ưu tiên quy định tại Điều 7 của Quy chế tuyển sinh đại học của Bộ GD&ĐT). 5.3. Tiêu chí phân ngành, chương trình đào tạo đối với các mã tuyển sinh theo nhóm ngành: Trường ĐHCN tuyển sinh theo từng ngành; mỗi ngành tương ứng với một chương trình đào tạo và một mã tuyển sinh. Thí sinh trúng tuyển vào ngành nào sẽ theo học chương trình đào tạo của ngành đó. 5.4. Điều chuyển linh hoạt số lượng tuyển sinh: Số lượng tuyển sinh theo từng phương thức và từng ngành có thể được điều chỉnh phù hợp với thực tế nguồn tuyển, bảo đảm không làm ảnh hưởng đến quyền lợi của thí sinh, không thay đổi tổng số lượng tuyển sinh của Nhà trường và không vượt quá năng lực đào tạo của từng ngành
+6. Tổ chức tuyển sinh 6.1. Trường ĐHCN xét tuyển theo kế hoạch tuyển sinh chung năm 2026 của Bộ GD&ĐT và của ĐHQGHN. 6.2. Hình thức tuyển sinh: trực tuyến/online, cụ thể: a) Với xét tuyển bằng kết quả thi tốt nghiệp THPT: Thí sinh đăng ký nguyện vọng xét tuyển trên hệ thống và theo kế hoạch chung của Bộ GD&ĐT (từ ngày 2/7/2026 đến 17h00 ngày 14/7/2026). b) Với xét tuyển thẳng, dự bị dân tộc: nộp hồ sơ về Trường ĐHCN trước 17 giờ ngày 20/6/2026. Thí sinh đã trúng tuyển theo kế hoạch xét tuyển thẳng thực hiện đăng ký nguyện vọng trên Hệ thống theo kế hoạch chung của Bộ GD&ĐT để lựa chọn chương trình đào tạo đã trúng tuyển thẳng hoặc đăng ký nguyện vọng xét tuyển khác. Thí sinh trúng tuyển thẳng lưu ý: Trường ĐHCN không yêu cầu thí sinh cam kết nhập học dưới mọi hình thức hoặc xác nhận nhập học sớm hơn lịch trình theo kế hoạch chung của ĐHQGHN và của Trường. c) Với xét tuyển bằng HSA, SAT và diện cộng điểm, diện dùng chứng chỉ tiếng Anh quốc tế IELTS/TOEFL iBT quy đổi thành điểm môn tiếng Anh trong tổ hợp xét tuyển: Thí sinh khai báo và nộp minh chứng xét tuyển trên hệ thống của Trường
 
-ĐHCN từ ngày 10/5/2026 đến 17 giờ ngày 20/6/2026 (mục “Đăng ký xét tuyển”
-trên Website: https://tuyensinh.uet.vnu.edu.vn/) và thực hiện đăng ký nguyện vọng
-trên Hệ thống theo kế hoạch chung của Bộ GD&ĐT (từ ngày 2/7/2026 đến 17h00
-ngày 14/7/2026).
-d) Lưu ý:
-1. Tất cả thí sinh dự tuyển thực hiện đăng ký xét tuyển trên Hệ thống (hoặc qua
-Cổng dịch vụ công quốc gia) theo kế hoạch chung và hướng dẫn của Bộ GD&ĐT.
-2. Thí sinh được đăng ký tối đa 15 nguyện vọng vào các chương trình đào tạo, các
-cơ sở giáo dục đại học khác nhau; nguyện vọng phải được sắp xếp theo thứ tự ưu tiên từ
-cao xuống thấp. Trong trường hợp nhiều nguyện vọng đủ điều kiện trúng tuyển, thí sinh
-chỉ được công nhận trúng tuyển và gọi nhập học theo nguyện vọng cao nhất.
-3. Thí sinh thể hiện nguyện vọng đăng ký xét tuyển trên Hệ thống như sau:
-a) Thứ tự ưu tiên của nguyện vọng (số 1 thể hiện nguyện vọng có thứ tự ưu tiên cao nhất);
-b) Lựa chọn đơn vị đào tạo, đơn vị tuyển sinh (mã trường);
-c) Lựa chọn chương trình đào tạo (mã xét tuyển).
-4. Trong đợt 1, thí sinh đăng ký xét tuyển và chỉ nộp lệ phí xét tuyển một lần duy
-nhất (không bao gồm lệ phí các kỳ thi năng khiếu, kỳ thi bổ trợ, kỳ thi độc lập) theo mức
-thu dịch vụ tuyển sinh do đơn vị đào tạo quy định.
-5. Các mốc thời gian thực hiện theo quy định của Bộ GD&ĐT; trường hợp có điều
-chỉnh, các mốc thời gian được cập nhật tương ứng.
-6.3. Nguyên tắc xét tuyển
-a) Điểm trúng tuyển được xác định để số lượng tuyển được theo từng ngành đào tạo
-phù hợp với số lượng tuyển sinh đã công bố và không thấp hơn ngưỡng đầu vào;
-b) Đối với một ngành đào tạo, tất cả thí sinh được xét chọn bình đẳng dựa trên điểm
-xét và điểm trúng tuyển quy đổi tương đương theo từng phương thức xét tuyển, tổ hợp xét
-tuyển, không phụ thuộc thứ tự ưu tiên của nguyện vọng đăng ký trừ trường hợp quy định
-tại điểm c khoản này;
-c) Trường hợp nhiều thí sinh có cùng điểm xét ở cuối danh sách, thứ tự xét ưu tiên
-đối với các thí sinh có điểm cộng thấp hơn; trường hợp nhiều thí sinh có cùng điểm xét ở
-cuối danh sách và có điểm cộng bằng nhau, thứ tự xét ưu tiên đối với các thí sinh có thứ tự
-ưu tiên nguyện vọng cao hơn;
-d) Việc sử dụng điểm ưu tiên khu vực, đối tượng để xét tuyển đảm bảo thống nhất,
-đồng bộ với quy định về điểm ưu tiên được quy định tại Điều 7 của Quy chế tuyển sinh đại
-học của Bộ GD&ĐT;
-7. Chính sách ưu tiên
-7.1. Xét tuyển thẳng: áp dụng với thí sinh diện theo khoản 2a Điều 8 Quy chế tuyển sinh
-đại học của Bộ GD& ĐT, cụ thể:
+ĐHCN từ ngày 10/5/2026 đến 17 giờ ngày 20/6/2026 (mục “Đăng ký xét tuyển” trên Website: https://tuyensinh.uet.vnu.edu.vn/) và thực hiện đăng ký nguyện vọng trên Hệ thống theo kế hoạch chung của Bộ GD&ĐT (từ ngày 2/7/2026 đến 17h00 ngày 14/7/2026). d) Lưu ý:
+1. Tất cả thí sinh dự tuyển thực hiện đăng ký xét tuyển trên Hệ thống (hoặc qua Cổng dịch vụ công quốc gia) theo kế hoạch chung và hướng dẫn của Bộ GD&ĐT.
+2. Thí sinh được đăng ký tối đa 15 nguyện vọng vào các chương trình đào tạo, các cơ sở giáo dục đại học khác nhau; nguyện vọng phải được sắp xếp theo thứ tự ưu tiên từ cao xuống thấp. Trong trường hợp nhiều nguyện vọng đủ điều kiện trúng tuyển, thí sinh chỉ được công nhận trúng tuyển và gọi nhập học theo nguyện vọng cao nhất.
+3. Thí sinh thể hiện nguyện vọng đăng ký xét tuyển trên Hệ thống như sau: a) Thứ tự ưu tiên của nguyện vọng (số 1 thể hiện nguyện vọng có thứ tự ưu tiên cao nhất); b) Lựa chọn đơn vị đào tạo, đơn vị tuyển sinh (mã trường); c) Lựa chọn chương trình đào tạo (mã xét tuyển).
+4. Trong đợt 1, thí sinh đăng ký xét tuyển và chỉ nộp lệ phí xét tuyển một lần duy nhất (không bao gồm lệ phí các kỳ thi năng khiếu, kỳ thi bổ trợ, kỳ thi độc lập) theo mức thu dịch vụ tuyển sinh do đơn vị đào tạo quy định.
+5. Các mốc thời gian thực hiện theo quy định của Bộ GD&ĐT; trường hợp có điều chỉnh, các mốc thời gian được cập nhật tương ứng. 6.3. Nguyên tắc xét tuyển a) Điểm trúng tuyển được xác định để số lượng tuyển được theo từng ngành đào tạo phù hợp với số lượng tuyển sinh đã công bố và không thấp hơn ngưỡng đầu vào; b) Đối với một ngành đào tạo, tất cả thí sinh được xét chọn bình đẳng dựa trên điểm xét và điểm trúng tuyển quy đổi tương đương theo từng phương thức xét tuyển, tổ hợp xét tuyển, không phụ thuộc thứ tự ưu tiên của nguyện vọng đăng ký trừ trường hợp quy định tại điểm c khoản này; c) Trường hợp nhiều thí sinh có cùng điểm xét ở cuối danh sách, thứ tự xét ưu tiên đối với các thí sinh có điểm cộng thấp hơn; trường hợp nhiều thí sinh có cùng điểm xét ở cuối danh sách và có điểm cộng bằng nhau, thứ tự xét ưu tiên đối với các thí sinh có thứ tự ưu tiên nguyện vọng cao hơn; d) Việc sử dụng điểm ưu tiên khu vực, đối tượng để xét tuyển đảm bảo thống nhất, đồng bộ với quy định về điểm ưu tiên được quy định tại Điều 7 của Quy chế tuyển sinh đại học của Bộ GD&ĐT;
+7. Chính sách ưu tiên 7.1. Xét tuyển thẳng: áp dụng với thí sinh diện theo khoản 2a Điều 8 Quy chế tuyển sinh đại học của Bộ GD& ĐT, cụ thể:
 
 ❖ Thí sinh đoạt giải nhất, nhì, ba trong kỳ thi chọn học sinh giỏi quốc gia, quốc tế do
 Bộ GD&ĐT tổ chức; thời gian đoạt giải không quá 3 năm tính tới thời điểm xét
