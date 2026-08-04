@@ -31,11 +31,11 @@ st.set_page_config(
 
 
 SUGGESTIONS = [
-    "Hoc phi tai RMIT Vietnam duoc thanh toan nhu the nao?",
-    "Dieu kien xin hoc bong Academic Achievement la gi?",
-    "Truong co ho tro cho o cho sinh vien khong?",
-    "Lam sao de dat phong hoc nhom o thu vien?",
-    "Cach dang ky hoc phan qua myRMIT nhu the nao?",
+    "Học phí tại RMIT Vietnam được thanh toán như thế nào?",
+    "Điều kiện xin học bổng Academic Achievement là gì?",
+    "Trường có hỗ trợ chỗ ở cho sinh viên không?",
+    "Làm sao để đặt phòng học nhóm ở thư viện?",
+    "Cách đăng ký học phần qua myRMIT như thế nào?",
 ]
 
 
@@ -88,7 +88,7 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
     if not sources:
         return
 
-    with st.expander(f"Nguon tham khao ({len(sources)} chunks)", expanded=False):
+    with st.expander(f"Nguồn tham khảo ({len(sources)} chunks)", expanded=False):
         for i, source in enumerate(sources, 1):
             metadata = source.get("metadata") if isinstance(source.get("metadata"), dict) else {}
             doc_type = metadata.get("type") or metadata.get("doc_type") or "unknown"
@@ -111,24 +111,24 @@ def answer_query(query: str, top_k: int, use_history: bool) -> dict[str, Any]:
 def render_sidebar() -> tuple[int, bool]:
     with st.sidebar:
         st.title("University Services RAG")
-        st.caption("Chatbot hoi dap ve hoc phi, hoc bong, cho o, thu vien va dang ky hoc phan.")
+        st.caption("Chatbot hỏi đáp về học phí, học bổng, chỗ ở, thư viện và đăng ký học phần.")
 
         st.divider()
-        st.subheader("Cau hoi goi y")
+        st.subheader("Câu hỏi gợi ý")
         for i, suggestion in enumerate(SUGGESTIONS, 1):
             if st.button(suggestion, use_container_width=True, key=f"suggestion_{i}"):
                 st.session_state.pending_query = suggestion
 
         st.divider()
-        st.subheader("Thiet lap")
-        top_k = st.slider("So chunks dua vao LLM", min_value=1, max_value=10, value=5)
-        use_history = st.toggle("Dung lich su hoi thoai cho follow-up", value=True)
+        st.subheader("Thiết lập")
+        top_k = st.slider("Số chunks đưa vào LLM", min_value=1, max_value=10, value=5)
+        use_history = st.toggle("Dùng lịch sử hội thoại cho follow-up", value=True)
 
         provider, model = llm_status()
         st.caption(f"LLM: {provider}")
         st.caption(f"Model: {model}")
 
-        if st.button("Xoa lich su chat", use_container_width=True):
+        if st.button("Xóa lịch sử chat", use_container_width=True):
             st.session_state.messages = []
             st.session_state.pending_query = None
             st.rerun()
@@ -158,11 +158,11 @@ def main() -> None:
     top_k, use_history = render_sidebar()
 
     st.title("University Services RAG Chatbot")
-    st.caption("Hoi dap dua tren tai lieu chinh sach va dich vu dai hoc, co citation va nguon tham khao.")
+    st.caption("Hỏi đáp dựa trên tài liệu chính sách và dịch vụ đại học, có citation và nguồn tham khảo.")
 
     render_history()
 
-    user_input = st.chat_input("Nhap cau hoi ve chinh sach hoac dich vu dai hoc...")
+    user_input = st.chat_input("Nhập câu hỏi về chính sách hoặc dịch vụ đại học...")
     query = st.session_state.pending_query or user_input
 
     if not query:
@@ -175,10 +175,10 @@ def main() -> None:
         st.markdown(query)
 
     with st.chat_message("assistant"):
-        with st.spinner("Dang truy van tai lieu va sinh cau tra loi..."):
+        with st.spinner("Đang truy vấn tài liệu và sinh câu trả lời..."):
             try:
                 response = answer_query(query, top_k=top_k, use_history=use_history)
-                answer = response.get("answer") or "Khong co cau tra loi."
+                answer = response.get("answer") or "Không có câu trả lời."
                 sources = response.get("sources", [])
                 meta = {
                     "retrieval_source": response.get("retrieval_source", "none"),
@@ -186,7 +186,7 @@ def main() -> None:
                     "llm_model": response.get("llm_model", "none"),
                 }
             except Exception as exc:
-                answer = f"Loi khi chay chatbot: {exc}"
+                answer = f"Lỗi khi chạy chatbot: {exc}"
                 sources = []
                 meta = {"retrieval_source": "error", "llm_provider": "none", "llm_model": "none"}
 

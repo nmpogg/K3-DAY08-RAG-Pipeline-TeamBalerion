@@ -47,7 +47,7 @@ OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL") or os.getenv(
 OPENAI_MODEL = os.getenv("OPENAI_MODEL") or os.getenv("LLM_MODEL", "gpt-4o-mini")
 
 NOT_VERIFIED_MESSAGE = (
-    "Toi khong the xac minh thong tin nay tu nguon hien co."
+    "Tôi không thể xác minh thông tin này từ nguồn dữ liệu hiện có."
 )
 
 
@@ -55,18 +55,18 @@ NOT_VERIFIED_MESSAGE = (
 # SYSTEM PROMPT
 # =============================================================================
 
-SYSTEM_PROMPT = """You are a Vietnamese assistant answering questions about
-university services and policies such as tuition, scholarships, accommodation,
-library services, and course registration.
+SYSTEM_PROMPT = """Bạn là trợ lý AI tiếng Việt, chuyên giải đáp thắc mắc về các
+dịch vụ và chính sách của trường đại học như học phí, học bổng, ký túc xá,
+dịch vụ thư viện và đăng ký môn học.
 
-Rules:
-1. Use only the provided context. Do not invent facts.
-2. Every factual claim must include an inline citation using the source labels
-   shown in the context, for example [Document 1: tuition-fees-rmit].
-3. If the context does not contain enough evidence, answer exactly:
-   "Toi khong the xac minh thong tin nay tu nguon hien co."
-4. Answer in Vietnamese with clear, concise paragraphs.
-5. Do not use external knowledge."""
+Quy tắc:
+1. CHỈ sử dụng thông tin từ ngữ cảnh được cung cấp. Tuyệt đối không tự bịa đặt thông tin.
+2. Mỗi thông tin thực tế được đưa ra phải kèm theo trích dẫn nguồn sử dụng các nhãn
+   trong ngữ cảnh được cung cấp, ví dụ: [Document 1: hoc-phi].
+3. Nếu ngữ cảnh không có đủ thông tin để trả lời câu hỏi, hãy trả lời chính xác câu sau:
+   "Tôi không thể xác minh thông tin này từ nguồn dữ liệu hiện có."
+4. Trả lời bằng tiếng Việt với các đoạn văn rõ ràng, súc tích.
+5. Không sử dụng kiến thức bên ngoài hệ thống."""
 
 
 # =============================================================================
@@ -288,9 +288,9 @@ Answer with citations using only the context above."""
 
 if __name__ == "__main__":
     test_queries = [
-        "Hoc phi tai RMIT Vietnam la bao nhieu?",
-        "Lam sao de dat phong hoc nhom o thu vien?",
-        "Sinh vien quoc te co nhung hoc bong nao?",
+        "Học phí tại RMIT Vietnam là bao nhiêu?",
+        "Làm sao để đặt phòng học nhóm ở thư viện?",
+        "Sinh viên quốc tế có những học bổng nào?",
     ]
 
     for q in test_queries:
