@@ -48,6 +48,7 @@ def retrieve(
     top_k: int = DEFAULT_TOP_K,
     score_threshold: float = SCORE_THRESHOLD,
     use_reranking: bool = True,
+    log_cb=None
 ) -> list[dict]:
     """
     Retrieval pipeline hoàn chỉnh với fallback logic.
@@ -68,6 +69,7 @@ def retrieve(
         top_k: Số lượng kết quả cuối cùng
         score_threshold: Ngưỡng điểm cosine gốc tối thiểu (KHÔNG phải điểm RRF)
         use_reranking: Có áp dụng reranking hay không
+        log_cb: Hàm callback để ghi log (tùy chọn)
 
     Returns:
         List of {
@@ -77,12 +79,15 @@ def retrieve(
             'source': str  # 'hybrid' hoặc 'pageindex'
         }
     """
+    if log_cb: log_cb("Đang thực hiện Semantic Search và Lexical Search...")
     # Step 1: Song song chạy semantic + lexical
     # Lấy top_k * 2 để có dư dả candidate cho reranking
     fetch_k = top_k * 2
     dense_results = semantic_search(query, top_k=fetch_k)
     sparse_results = lexical_search(query, top_k=fetch_k)
 
+    if log_cb: log_cb(f"Đã tìm thấy {len(dense_results)} kết quả semantic và {len(sparse_results)} kết quả lexical.")
+    if log_cb: log_cb("Đang gộp kết quả bằng Reciprocal Rank Fusion (RRF)...")
     # Step 2: Hợp nhất (Merge) bằng RRF
     # rerank_rrf nhận list các danh sách kết quả và gộp lại
     merged = rerank_rrf([dense_results, sparse_results], top_k=fetch_k)
@@ -91,6 +96,7 @@ def retrieve(
 
     # Step 3: Rerank
     if use_reranking and merged:
+        if log_cb: log_cb(f"Đang chấm điểm lại (rerank) bằng mô hình {RERANK_METHOD}...")
         # Mặc định gọi RERANK_METHOD (đã thiết lập 'cross_encoder' hay 'rrf')
         # Gọi thẳng rerank từ task7
         final_results = rerank(query, merged, top_k=top_k, method=RERANK_METHOD)
@@ -105,13 +111,19 @@ def retrieve(
     best_dense_score = dense_results[0]["score"] if dense_results else 0.0
 
     if best_dense_score < score_threshold:
-        print(f"  ⚠ Semantic best score ({best_dense_score:.3f}) < threshold ({score_threshold}). Falling back to PageIndex...")
+        msg = f"⚠ Điểm Semantic cao nhất ({best_dense_score:.3f}) < ngưỡng ({score_threshold}). Đang Fallback sang PageIndex..."
+        print(f"  {msg}")
+        if log_cb: log_cb(msg)
+        
         fallback = pageindex_search(query, top_k=top_k)
         if fallback:
+            if log_cb: log_cb("Đã lấy được kết quả từ PageIndex.")
             return fallback
         # Nếu fallback cũng không ra gì, đành trả về kết quả hybrid rác
+        if log_cb: log_cb("⚠ PageIndex không trả về kết quả. Tiếp tục dùng kết quả RAG cơ bản.")
         print("  ⚠ PageIndex fallback returned empty, returning hybrid results.")
 
+    if log_cb: log_cb(f"Hoàn tất truy xuất. Chọn được {len(final_results[:top_k])} chunks phù hợp nhất.")
     return final_results[:top_k]
 
 

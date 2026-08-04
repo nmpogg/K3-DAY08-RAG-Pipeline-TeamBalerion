@@ -23,8 +23,8 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 
 st.set_page_config(
-    page_title="University Services RAG Chatbot",
-    page_icon="U",
+    page_title="Chatbot RAG Dịch Vụ Đại Học",
+    page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -88,7 +88,11 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
     if not sources:
         return
 
+<<<<<<< HEAD
     with st.expander(f"Nguồn tham khảo ({len(sources)} chunks)", expanded=False):
+=======
+    with st.expander(f"Nguồn tham khảo ({len(sources)} đoạn)", expanded=False):
+>>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
         for i, source in enumerate(sources, 1):
             metadata = source.get("metadata") if isinstance(source.get("metadata"), dict) else {}
             doc_type = metadata.get("type") or metadata.get("doc_type") or "unknown"
@@ -96,7 +100,7 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
             score_text = f"{score:.4f}" if isinstance(score, (int, float)) else "n/a"
 
             st.markdown(f"**{i}. {source_title(source, i)}**")
-            st.caption(f"type: {doc_type} | score: {score_text}")
+            st.caption(f"Loại tài liệu: {doc_type} | Điểm liên quan: {score_text}")
             content = str(source.get("content", "")).strip()
             st.code(content[:900] + ("..." if len(content) > 900 else ""), language="text")
 
@@ -110,8 +114,13 @@ def answer_query(query: str, top_k: int, use_history: bool) -> dict[str, Any]:
 
 def render_sidebar() -> tuple[int, bool]:
     with st.sidebar:
+<<<<<<< HEAD
         st.title("University Services RAG")
         st.caption("Chatbot hỏi đáp về học phí, học bổng, chỗ ở, thư viện và đăng ký học phần.")
+=======
+        st.title("Chatbot RAG Dịch Vụ Đại Học")
+        st.caption("Hỏi đáp về học phí, học bổng, chỗ ở, thư viện và đăng ký học phần.")
+>>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
 
         st.divider()
         st.subheader("Câu hỏi gợi ý")
@@ -121,8 +130,13 @@ def render_sidebar() -> tuple[int, bool]:
 
         st.divider()
         st.subheader("Thiết lập")
+<<<<<<< HEAD
         top_k = st.slider("Số chunks đưa vào LLM", min_value=1, max_value=10, value=5)
         use_history = st.toggle("Dùng lịch sử hội thoại cho follow-up", value=True)
+=======
+        top_k = st.slider("Số đoạn tài liệu đưa vào LLM", min_value=1, max_value=10, value=5)
+        use_history = st.toggle("Dùng lịch sử hội thoại cho câu hỏi tiếp nối", value=True)
+>>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
 
         provider, model = llm_status()
         st.caption(f"LLM: {provider}")
@@ -134,7 +148,7 @@ def render_sidebar() -> tuple[int, bool]:
             st.rerun()
 
         st.divider()
-        st.caption("Pipeline: Task 9 retrieval -> Task 10 generation with citation")
+        st.caption("Pipeline: Task 9 truy xuất tài liệu -> Task 10 sinh câu trả lời có citation")
 
     return top_k, use_history
 
@@ -157,7 +171,11 @@ def main() -> None:
     init_state()
     top_k, use_history = render_sidebar()
 
+<<<<<<< HEAD
     st.title("University Services RAG Chatbot")
+=======
+    st.title("Chatbot RAG Dịch Vụ Đại Học")
+>>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
     st.caption("Hỏi đáp dựa trên tài liệu chính sách và dịch vụ đại học, có citation và nguồn tham khảo.")
 
     render_history()
@@ -175,7 +193,11 @@ def main() -> None:
         st.markdown(query)
 
     with st.chat_message("assistant"):
+<<<<<<< HEAD
         with st.spinner("Đang truy vấn tài liệu và sinh câu trả lời..."):
+=======
+        with st.spinner("Đang truy xuất tài liệu và sinh câu trả lời..."):
+>>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
             try:
                 response = answer_query(query, top_k=top_k, use_history=use_history)
                 answer = response.get("answer") or "Không có câu trả lời."
