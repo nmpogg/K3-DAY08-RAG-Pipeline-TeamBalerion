@@ -47,7 +47,7 @@ OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL") or os.getenv(
 OPENAI_MODEL = os.getenv("OPENAI_MODEL") or os.getenv("LLM_MODEL", "gpt-4o-mini")
 
 NOT_VERIFIED_MESSAGE = (
-    "Toi khong the xac minh thong tin nay tu nguon hien co."
+    "Tôi không thể xác minh thông tin này từ nguồn hiện có."
 )
 
 
@@ -64,7 +64,7 @@ Rules:
 2. Every factual claim must include an inline citation using the source labels
    shown in the context, for example [Document 1: tuition-fees-rmit].
 3. If the context does not contain enough evidence, answer exactly:
-   "Toi khong the xac minh thong tin nay tu nguon hien co."
+   "Tôi không thể xác minh thông tin này từ nguồn hiện có."
 4. Answer in Vietnamese with clear, concise paragraphs.
 5. Do not use external knowledge."""
 
@@ -288,9 +288,9 @@ Answer with citations using only the context above."""
 
 if __name__ == "__main__":
     test_queries = [
-        "Hoc phi tai RMIT Vietnam la bao nhieu?",
-        "Lam sao de dat phong hoc nhom o thu vien?",
-        "Sinh vien quoc te co nhung hoc bong nao?",
+        "Học phí tại RMIT Vietnam là bao nhiêu?",
+        "Làm sao để đặt phòng học nhóm ở thư viện?",
+        "Sinh viên quốc tế có những học bổng nào?",
     ]
 
     for q in test_queries:
