@@ -60,6 +60,29 @@ COLLECTION_NAME = "university_services_docs"
 
 
 # =============================================================================
+# SHARED HELPERS (dùng chung với Task 5, 7, 9...)
+# =============================================================================
+
+_embedding_model = None  # cache để tránh reload model mỗi lần gọi
+
+
+def get_embedding_model():
+    """Trả về SentenceTransformer instance (singleton, cached)."""
+    global _embedding_model
+    if _embedding_model is None:
+        from sentence_transformers import SentenceTransformer
+        _embedding_model = SentenceTransformer(EMBEDDING_MODEL)
+    return _embedding_model
+
+
+def get_collection():
+    """Trả về ChromaDB collection đã được index ở Task 4."""
+    import chromadb
+    client = chromadb.PersistentClient(path=str(CHROMA_DIR))
+    return client.get_collection(name=COLLECTION_NAME)
+
+
+# =============================================================================
 # IMPLEMENTATION
 # =============================================================================
 
