@@ -31,9 +31,11 @@ def setup_directory():
 
 # TODO: Điền danh sách URL bài viết cần crawl
 ARTICLE_URLS = [
-    # Ví dụ (trang công khai RMIT Vietnam):
-    # "https://www.rmit.edu.vn/libraryvn/...",
-    # "https://www.rmit.edu.vn/students/...",
+    "https://flss.vnu.edu.vn/hamburg-2026-hanh-trinh-trao-doi-van-hoa-va-hoc-tap-cua-hoc-sinh-thpt-chuyen-ngoai-ngu/",
+    "https://flss.vnu.edu.vn/hoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc/",
+    "https://flss.vnu.edu.vn/thu-chuc-mung-tu-thay-hieu-truong-truong-thpt-chuyen-ngoai-ngu-gui-den-hoc-sinh-k58/",
+    "https://flss.vnu.edu.vn/dau-an-hanh-trinh-chuyen-giao-luu-hoc-tap-tai-dai-loan-cua-hoc-sinh-truong-thpt-chuyen-ngoai-ngu-2026/",
+    "https://flss.vnu.edu.vn/tram-ky-uc-k55-thanh-pho-cua-nhung-vi-sao/",
 ]
 
 
@@ -51,16 +53,27 @@ async def crawl_article(url: str) -> dict:
     """
     from crawl4ai import AsyncWebCrawler
 
-    # TODO: Implement crawling logic
-    # async with AsyncWebCrawler() as crawler:
-    #     result = await crawler.arun(url=url)
-    #     return {
-    #         "url": url,
-    #         "title": result.metadata.get("title", "Unknown"),
-    #         "date_crawled": datetime.now().isoformat(),
-    #         "content_markdown": result.markdown,
-    #     }
-    raise NotImplementedError("Implement crawl_article")
+    async with AsyncWebCrawler() as crawler:
+        result = await crawler.arun(url=url)
+        
+        # Lấy title từ metadata hoặc HTML
+        title = ""
+        if result.metadata:
+            title = result.metadata.get("title") or result.metadata.get("og:title", "")
+        
+        if not title and result.html:
+            from bs4 import BeautifulSoup
+            soup = BeautifulSoup(result.html, "html.parser")
+            title_el = soup.find(class_="title") or soup.find("h1") or soup.find("h2")
+            if title_el:
+                title = title_el.get_text().strip()
+
+        return {
+            "url": url,
+            "title": title or "Unknown Title",
+            "date_crawled": datetime.now().isoformat(),
+            "content_markdown": result.markdown or "",
+        }
 
 
 async def crawl_all():
@@ -74,7 +87,7 @@ async def crawl_all():
         # Lưu file JSON
         filename = f"article_{i:02d}.json"
         filepath = DATA_DIR / filename
-        filepath.write_text(json.dumps(article, ensure_ascii=False, indent=2))
+        filepath.write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"  ✓ Saved: {filepath}")
 
 
