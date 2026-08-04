@@ -207,7 +207,7 @@ def _get_openai_client():
     )
 
 
-def _call_llm(system_prompt: str, user_message: str) -> tuple[str, str, str]:
+def _call_llm(system_prompt: str, user_message: str, temperature: float = TEMPERATURE) -> tuple[str, str, str]:
     client, model, provider = _get_openai_client()
     response = client.chat.completions.create(
         model=model,
@@ -215,7 +215,7 @@ def _call_llm(system_prompt: str, user_message: str) -> tuple[str, str, str]:
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_message},
         ],
-        temperature=TEMPERATURE,
+        temperature=temperature,
         top_p=TOP_P,
         max_tokens=MAX_TOKENS,
     )
@@ -227,19 +227,21 @@ def _call_llm(system_prompt: str, user_message: str) -> tuple[str, str, str]:
 # GENERATION
 # =============================================================================
 
-def _retrieve_context(query: str, top_k: int) -> list[dict]:
+def _retrieve_context(query: str, top_k: int, log_cb=None) -> list[dict]:
     try:
         from .task9_retrieval_pipeline import retrieve
     except ImportError:
         from src.task9_retrieval_pipeline import retrieve
 
-    return retrieve(query, top_k=top_k)
+    return retrieve(query, top_k=top_k, log_cb=log_cb)
 
 
 def generate_with_citation(
     query: str,
     top_k: int = TOP_K,
     context_chunks: list[dict] | None = None,
+    log_cb=None,
+    temperature: float = TEMPERATURE,
 ) -> dict[str, Any]:
     """
     End-to-end RAG generation with citations.
@@ -249,6 +251,8 @@ def generate_with_citation(
         top_k: Number of chunks to retrieve when context_chunks is not provided.
         context_chunks: Optional chunks supplied by caller. This allows Task 10
             to be tested before Task 9 retrieval is implemented.
+        log_cb: Optional callback for UI logging.
+        temperature: LLM generation temperature.
 
     Returns:
         {
@@ -259,15 +263,18 @@ def generate_with_citation(
             "llm_model": str,
         }
     """
+    if log_cb: log_cb(f"Bắt đầu quy trình RAG cho câu hỏi: '{query}'")
+
     if context_chunks is None:
         try:
-            chunks = _retrieve_context(query, top_k=top_k)
+            chunks = _retrieve_context(query, top_k=top_k, log_cb=log_cb)
         except NotImplementedError:
             chunks = []
     else:
         chunks = list(context_chunks)
 
     if not chunks:
+        if log_cb: log_cb("Không tìm thấy ngữ cảnh nào, trả về câu trả lời mặc định.")
         return {
             "answer": NOT_VERIFIED_MESSAGE,
             "sources": [],
@@ -290,7 +297,10 @@ Question:
 
 Answer with citations using only the context above."""
 
-    answer, provider, model = _call_llm(SYSTEM_PROMPT, user_message)
+    if log_cb: log_cb(f"Đang sinh câu trả lời với LLM (temperature={temperature})...")
+    answer, provider, model = _call_llm(SYSTEM_PROMPT, user_message, temperature=temperature)
+    
+    if log_cb: log_cb("Đã nhận được câu trả lời từ LLM!")
 
     return {
         "answer": answer,
