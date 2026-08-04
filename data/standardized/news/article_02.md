@@ -1,0 +1,93 @@
+# HỌC SINH CHUYÊN NGOẠI NGỮ TRẢI NGHIỆM MÔI TRƯỜNG HỌC TẬP QUỐC TẾ TẠI HÀN QUỐC – Trường THPT Chuyên Ngoại ngữ
+
+**Source:** https://flss.vnu.edu.vn/hoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc/
+**Crawled:** 2026-08-04T10:38:13.525771
+
+---
+[![Trường THPT Chuyên Ngoại ngữ](https://flss.vnu.edu.vn/files/uploads/2023/10/Banner-1500x125-CNN-1.jpg)](https://flss.vnu.edu.vn "Trường THPT Chuyên Ngoại ngữ")
+## Trường THPT Chuyên Ngoại ngữ
+[ ![Trường THPT Chuyên Ngoại ngữ - Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội](https://ulis.vnu.edu.vn/files/uploads/2023/08/Logo-CNN-BIG.png) ](https://flss.vnu.edu.vn "Trường THPT Chuyên Ngoại ngữ")
+## Trường THPT Chuyên Ngoại ngữ
+  * [](https://flss.vnu.edu.vn/)
+  * [Giới thiệu](https://flss.vnu.edu.vn/gioi-thieu/)
+    * [Những mốc lịch sử](https://flss.vnu.edu.vn/gioi-thieu/nhung-moc-lich-su/)
+    * [Chiến lực phát triển](https://flss.vnu.edu.vn/gioi-thieu/chien-luc-phat-trien/)
+    * [Chương trình đào tạo](https://flss.vnu.edu.vn/gioi-thieu/chuong-trinh-dao-tao/)
+    * [Thành tích đã đạt được](https://flss.vnu.edu.vn/gioi-thieu/thanh-tich-da-dat-duoc/)
+    * [Cơ cấu tổ chức](https://flss.vnu.edu.vn/gioi-thieu/co-cau-to-chuc/)
+  * [Tin tức & Thông báo](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/)
+    * [Tin tức](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/tintuc/)
+    * [Thông báo](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/thongbao/)
+  * [Tuyển sinh](https://flss.vnu.edu.vn/chuyenmuc/tuyensinh/)
+    * [Tuyển sinh THPT](https://flss.vnu.edu.vn/chuyenmuc/tuyensinh/thpt/)
+    * [Lớp bồi dưỡng kiến thức](https://flss.vnu.edu.vn/chuyenmuc/tuyensinh/bdkt/)
+  * Thủ tục hành chính
+    * [Hành chính một cửa](https://flssfasttrack.edu.vn/)
+    * [Văn bản, biểu mẫu](https://flss.vnu.edu.vn/vanban-bieumau/)
+  * [Thời khóa biểu](https://flss.vnu.edu.vn/chuyenmuc/thoikhoabieu/)
+  * [Học bổng, du học](https://flss.vnu.edu.vn/chuyenmuc/hocbong-duhoc/)
+  * [Gương mặt CNNer](https://flss.vnu.edu.vn/chuyenmuc/guong-mat-cnner/)
+  * [Liên hệ](https://flss.vnu.edu.vn/lienhe/)
+
+[ ](https://flss.vnu.edu.vn/hoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc/) [ ](https://flss.vnu.edu.vn/hoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc/)
+[ ](https://flss.vnu.edu.vn) » [Tin tức & Thông báo](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/) » [Tin tức](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/tintuc/) » HỌC SINH CHUYÊN NGOẠI NGỮ TRẢI NGHIỆM MÔI TRƯỜNG HỌC TẬP QUỐC TẾ TẠI HÀN QUỐC
+## HỌC SINH CHUYÊN NGOẠI NGỮ TRẢI NGHIỆM MÔI TRƯỜNG HỌC TẬP QUỐC TẾ TẠI HÀN QUỐC
+Th7 09, 2026 _in_ [Tin tức](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/tintuc/ "View all posts in Tin tức")
+[](https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Facebook")[](https://www.addtoany.com/add_to/facebook_messenger?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Messenger")[](https://www.addtoany.com/add_to/google_gmail?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Gmail")[](https://www.addtoany.com/add_to/print?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Print")[](https://www.addtoany.com/add_to/copy_link?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Copy Link")
+**Từ ngày 20 đến 26/6/2026, đoàn gồm 10 học sinh Trường THPT Chuyên Ngoại ngữ và 1 học sinh Trường THPT Khoa học Giáo dục, ĐHQG HN do cô giáo Hán Thu Phương dẫn đoàn đã tham gia chương trình 2026 Vietnamese High Schools Youth Empowerment Program do ESG Youth Forum (Hàn Quốc) tổ chức.**
+Chương trình không chỉ mang đến cơ hội học tập trong môi trường giáo dục quốc tế mà còn góp phần thúc đẩy giao lưu, hợp tác giữa học sinh Việt Nam với các trường đại học và tổ chức quốc tế tại Hàn Quốc. Thông qua các hoạt động học thuật, trải nghiệm và trao đổi văn hóa, học sinh được trang bị kiến thức về phát triển bền vững, rèn luyện năng lực lãnh đạo và nuôi dưỡng tư duy công dân toàn cầu.
+Sau khi khởi hành từ sân bay quốc tế Nội Bài và hạ cánh an toàn tại sân bay quốc tế Incheon, đoàn đã chính thức bắt đầu hành trình tham gia Youth Empowerment Program 2026.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-1.png)
+Điểm đến đầu tiên của đoàn là Bảo tàng Chữ viết Thế giới (National Museum of World Writing Systems), nơi học sinh được tìm hiểu về lịch sử và sự phát triển của các hệ thống chữ viết trên thế giới. 
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-2.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-3-768x1024.png)
+Tiếp đó, đoàn tham quan và tìm hiểu về Incheon Free Economic Zone (IFEZ), khám phá mô hình đô thị thông minh Songdo và định hướng phát triển bền vững của Hàn Quốc. Những hoạt động đầu tiên đã mang đến cho học sinh nhiều trải nghiệm bổ ích, đồng thời mở ra góc nhìn mới về giáo dục, văn hóa và hội nhập quốc tế.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-5.png)
+Ngày thứ hai của chương trình, đoàn giáo viên và học sinh đã đến Incheon Global Campus (IGC) – mô hình giáo dục đại học quốc tế tiêu biểu của Hàn Quốc. Tại đây, đoàn được giới thiệu về bốn trường đại học thành viên gồm SUNY Korea, University of Utah, George Mason University và Ghent University, đồng thời tham quan khuôn viên, hệ thống giảng đường, phòng học và các cơ sở vật chất hiện đại. Bữa trưa tại căng tin của IGC cũng mang đến cho học sinh cơ hội trải nghiệm đời sống của sinh viên trong môi trường đại học quốc tế.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-6-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-7-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-8-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-9-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-10.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-11.png)
+Bên cạnh đó, đoàn đã có cơ hội tham quan Trung tâm Nghiên cứu và Phát triển (R&D) của Tập đoàn POSCO – một trong những tập đoàn thép hàng đầu thế giới. Chuyến tham quan không chỉ giúp học sinh tìm hiểu về hoạt động nghiên cứu, đổi mới công nghệ trong lĩnh vực công nghiệp mà còn mang đến góc nhìn thực tiễn về sự gắn kết giữa giáo dục, nghiên cứu và phát triển bền vững.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-12.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-13.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-14.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-15.png)
+Ngày thứ ba của chương trình mang đến chuỗi hoạt động học thuật chuyên sâu. Học sinh tham dự hai bài giảng từ các giảng viên đến từ George Mason University và University of Utah với chủ đề lãnh đạo và phát triển bền vững, qua đó tiếp cận những góc nhìn đa chiều về vai trò của thế hệ trẻ trong việc giải quyết các thách thức toàn cầu.  
+
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-16.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-17.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-18-1024x795.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-19.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-20-1024x768.png)
+Đoàn cũng có cơ hội tham quan Văn phòng Tiểu vùng Đông và Đông Bắc Á thuộc Ủy ban Kinh tế và Xã hội châu Á – Thái Bình Dương của Liên Hợp Quốc (UNESCAP-ENEA) và Quỹ Khí hậu Xanh (Green Climate Fund – GCF) tại Hàn Quốc. Thông qua các bài giảng và hoạt động trao đổi với chuyên gia, học sinh được tìm hiểu về các vấn đề kinh tế – xã hội, biến đổi khí hậu và những sáng kiến phát triển bền vững đang được triển khai trên phạm vi quốc tế.  
+
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-21.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-22.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-23.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-24.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-25-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-26.png)
+Khép lại ngày học tập, các em được chia thành các nhóm để phát triển dự án với chủ đề “Youth leadership and sustainable development”, vận dụng những kiến thức đã tiếp thu để xây dựng các ý tưởng và giải pháp sáng tạo hướng tới một tương lai bền vững. 
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-27.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-28.png)
+Bên cạnh các hoạt động học thuật, học sinh còn có cơ hội tìm hiểu những nét đặc sắc của văn hóa Hàn Quốc thông qua lớp học chế biến các món ăn truyền thống như miến trộn và bánh kim chi, cũng như lớp học về nghi lễ và văn hóa truyền thống của xứ sở kim chi.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-29.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-30.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-31.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-32.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-33.png)
+Đoàn tham quan Bảo tàng Quốc gia Hàn Quốc, Cung điện Gyeongbokgung và Tháp Namsan – một trong những biểu tượng của thủ đô Seoul. Trong hành trình khám phá, học sinh được mặc trang phục truyền thống Hanbok, tìm hiểu về lịch sử và văn hóa Hàn Quốc, đồng thời ngắm nhìn toàn cảnh thành phố từ Tháp Namsan. Khép lại chương trình là khoảng thời gian tự do trải nghiệm ẩm thực đường phố và tham quan các khu phố mua sắm sầm uất, mang đến cho các em nhiều kỷ niệm đáng nhớ về đất nước và con người Hàn Quốc.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-34-1024x768.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-35.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-36.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-37-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-38-768x1024.png)
+Ngày cuối cùng của chương trình khép lại bằng phần thuyết trình dự án của các nhóm học sinh với chủ đề “Youth leadership and sustainable development”. Những ý tưởng sáng tạo, gắn liền với bối cảnh thực tiễn tại Việt Nam đã thể hiện tư duy, tinh thần làm việc nhóm và khả năng vận dụng những kiến thức, trải nghiệm tích lũy trong suốt chương trình.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-39-1024x683.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-40-1024x768.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-41-1024x767.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-42-1024x683.png)
+Sau phần trình bày, học sinh được trao giấy chứng nhận hoàn thành chương trình và các giải thưởng dành cho những dự án xuất sắc. 
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-43-1024x683.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-44-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-45-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-46-1024x683.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-47-1024x683.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-48-1024x683.png)
+Trước khi chia tay, các thành viên cùng tham gia hoạt động viết thư gửi gắm những lời cảm ơn, lời chúc và những kỷ niệm đẹp tới bạn bè quốc tế. Khép lại hành trình tại Hàn Quốc, đoàn di chuyển ra sân bay Incheon để trở về Việt Nam, mang theo nhiều trải nghiệm quý báu và những bài học ý nghĩa về học tập, văn hóa và hội nhập quốc tế.
+![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-49-768x1024.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-50-1024x768.png) ![](https://flss.vnu.edu.vn/files/uploads/2026/07/anh-51-1024x768.png)
+[](https://www.addtoany.com/add_to/facebook?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Facebook")[](https://www.addtoany.com/add_to/facebook_messenger?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Messenger")[](https://www.addtoany.com/add_to/google_gmail?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Gmail")[](https://www.addtoany.com/add_to/print?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Print")[](https://www.addtoany.com/add_to/copy_link?linkurl=https%3A%2F%2Fflss.vnu.edu.vn%2Fhoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc%2F&linkname=H%E1%BB%8CC%20SINH%20CHUY%C3%8AN%20NGO%E1%BA%A0I%20NG%E1%BB%AE%20TR%E1%BA%A2I%20NGHI%E1%BB%86M%20M%C3%94I%20TR%C6%AF%E1%BB%9CNG%20H%E1%BB%8CC%20T%E1%BA%ACP%20QU%E1%BB%90C%20T%E1%BA%BE%20T%E1%BA%A0I%20H%C3%80N%20QU%E1%BB%90C "Copy Link")
+[ ](https://flss.vnu.edu.vn/hamburg-2026-hanh-trinh-trao-doi-van-hoa-va-hoc-tap-cua-hoc-sinh-thpt-chuyen-ngoai-ngu/ "Previous Post")[ ](https://flss.vnu.edu.vn/thong-bao-ve-viec-tuyen-giao-vien-chuyen-vien-hop-dong-tai-truong-thpt-chuyen-ngoai-ngu/ "Next Post")
+[![](http://112.137.136.34/files/uploads/2023/08/ULIS-Logo-RBG-Transparent-TextBlue.png)](http://ulis.vnu.edu.vn/)
+[![](http://112.137.136.34/files/uploads/2023/08/Logo-CNN-BIG.png)](https://flss.vnu.edu.vn/)
+### Bài viết mới
+  * ![](https://flss.vnu.edu.vn/files/uploads/2025/08/z3170983760106_2699ed9bbf0fea929d9023327f21777d-210x140.jpg)
+[Thông báo](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/thongbao/ "View all posts in Thông báo") [Thông báo về việc đăng ký xe tuyến năm học 2026-2027](https://flss.vnu.edu.vn/thong-bao-ve-viec-dang-ky-xe-tuyen-nam-hoc-2026-2027/) [](https://flss.vnu.edu.vn/thong-bao-ve-viec-dang-ky-xe-tuyen-nam-hoc-2026-2027/#respond)
+  * ![](https://flss.vnu.edu.vn/files/uploads/2024/03/mau-thong-bao_2204184241-210x140.png)
+[Thông báo](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/thongbao/ "View all posts in Thông báo") [Danh sách lớp khóa học khối 10 – K58, năm học 2026-2027](https://flss.vnu.edu.vn/danh-sach-lop-khoa-hoc-khoi-10-k58-nam-hoc-2026-2027/) [](https://flss.vnu.edu.vn/danh-sach-lop-khoa-hoc-khoi-10-k58-nam-hoc-2026-2027/#respond)
+  * ![](https://flss.vnu.edu.vn/files/uploads/2026/07/z7768849401122_e6c13d398007c3479036762cd1cb20b8-210x140.jpg)
+[Thông báo](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/thongbao/ "View all posts in Thông báo") [Lịch kiểm tra, danh sách phòng kiểm tra chọn các đội tuyển học sinh giỏi Quốc gia môn Tiếng Anh, Nga, Pháp, Trung Quốc và Nhật Bản vòng 1 năm học 2026-2027](https://flss.vnu.edu.vn/lich-kiem-tra-danh-sach-phong-kiem-tra-chon-cac-doi-tuyen-hoc-sinh-gioi-quoc-gia-mon-tieng-anh-nga-phap-trung-quoc-va-nhat-ban-vong-1-nam-hoc-2026-2027/) [](https://flss.vnu.edu.vn/lich-kiem-tra-danh-sach-phong-kiem-tra-chon-cac-doi-tuyen-hoc-sinh-gioi-quoc-gia-mon-tieng-anh-nga-phap-trung-quoc-va-nhat-ban-vong-1-nam-hoc-2026-2027/#respond)
+  * ![](https://flss.vnu.edu.vn/files/uploads/2026/07/z8024301952245_8ec286ba552de6379a1598c7394b6100-210x140.jpg)
+[Tin tức](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/tintuc/ "View all posts in Tin tức") [HAMBURG 2026: HÀNH TRÌNH TRAO ĐỔI VĂN HÓA VÀ HỌC TẬP CỦA HỌC SINH THPT CHUYÊN NGOẠI NGỮ](https://flss.vnu.edu.vn/hamburg-2026-hanh-trinh-trao-doi-van-hoa-va-hoc-tap-cua-hoc-sinh-thpt-chuyen-ngoai-ngu/) [](https://flss.vnu.edu.vn/hamburg-2026-hanh-trinh-trao-doi-van-hoa-va-hoc-tap-cua-hoc-sinh-thpt-chuyen-ngoai-ngu/#respond)
+  * ![](https://flss.vnu.edu.vn/files/uploads/2026/07/1-210x140.jpg)
+[Tin tức](https://flss.vnu.edu.vn/chuyenmuc/tintuc-thongbao/tintuc/ "View all posts in Tin tức") [HỌC SINH CHUYÊN NGOẠI NGỮ TRẢI NGHIỆM MÔI TRƯỜNG HỌC TẬP QUỐC TẾ TẠI HÀN QUỐC](https://flss.vnu.edu.vn/hoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc/) [](https://flss.vnu.edu.vn/hoc-sinh-chuyen-ngoai-ngu-trai-nghiem-moi-truong-hoc-tap-quoc-te-tai-han-quoc/#respond)
+
+
+![](http://112.137.136.34/files/uploads/2023/08/CNN-ImageFooter-1024x169.png)
+**Địa chỉ:** Đường Phạm Văn Đồng, Cầu Giấy, Hà Nội  
+**Tel:** +84 243 754 9958  
+**Email:** info@flss.edu.vn  
+| Liên kết nhanh  |  
+| --- |  
+| [- Trường Đại học Ngoại ngữ - ĐHQGHN](https://ulis.vnu.edu.vn/)  |  
+| [- Hành chính một cửa](https://flssfasttrack.edu.vn/)  |  
+| [- Văn bản biểu mẫu](https://flss.vnu.edu.vn/)  |  
+**© 2023 Trường THPT Chuyên Ngoại ngữ - Trường Đại học Ngoại ngữ - ĐHQGHN**

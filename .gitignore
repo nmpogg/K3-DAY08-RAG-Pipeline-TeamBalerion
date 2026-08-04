@@ -5,16 +5,24 @@ __pycache__/
 .venv/
 venv/
 *.egg-info/
+.ruff_cache/
+.mypy_cache/
 
 # Env (keys)
 .env
+.env.local
+.streamlit/secrets.toml
 
 # Temp PDF conversion cache
 data/_tmp_pdf/
 
 # Temp / cache
 .pytest_cache/
+.streamlit_logs/
+.history/
 *.tmp
+*.log
+chroma_db/
 pageindex_doc_ids.json
 pageindex_pdfs/
 
