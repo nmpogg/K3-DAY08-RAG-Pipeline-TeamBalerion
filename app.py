@@ -1,4 +1,4 @@
-﻿"""
+"""
 Streamlit chatbot for the University Services RAG project.
 
 Run:
@@ -36,6 +36,8 @@ SUGGESTIONS = [
     "Trường có hỗ trợ chỗ ở cho sinh viên không?",
     "Làm sao để đặt phòng học nhóm ở thư viện?",
     "Cách đăng ký học phần qua myRMIT như thế nào?",
+    "Mức học bổng cấp cho một học sinh là bao nhiêu ?",
+    "Xét tuyển theo HSA áp dụng cho thí sinh nào ?",
 ]
 
 
@@ -92,11 +94,17 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
         for i, source in enumerate(sources, 1):
             metadata = source.get("metadata") if isinstance(source.get("metadata"), dict) else {}
             doc_type = metadata.get("type") or metadata.get("doc_type") or "unknown"
-            score = source.get("score")
-            score_text = f"{score:.4f}" if isinstance(score, (int, float)) else "n/a"
+            
+            # Format scores
+            s_sem = f"{source.get('semantic_score', 0):.4f}" if 'semantic_score' in source else "N/A"
+            s_lex = f"{source.get('lexical_score', 0):.4f}" if 'lexical_score' in source else "N/A"
+            s_rrf = f"{source.get('rrf_score', 0):.4f}" if 'rrf_score' in source else "N/A"
+            s_final = f"{source.get('final_score', source.get('score', 0)):.4f}"
+            
+            score_text = f"🎯 Rerank: {s_final} | Semantic: {s_sem} | Lexical: {s_lex} | RRF: {s_rrf}"
 
             st.markdown(f"**{i}. {source_title(source, i)}**")
-            st.caption(f"Loại tài liệu: {doc_type} | Điểm liên quan: {score_text}")
+            st.caption(f"Loại tài liệu: {doc_type} | {score_text}")
             content = str(source.get("content", "")).strip()
             st.code(content[:900] + ("..." if len(content) > 900 else ""), language="text")
 

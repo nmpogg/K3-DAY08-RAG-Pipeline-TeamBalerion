@@ -89,19 +89,26 @@ def retrieve(
     if log_cb: log_cb(f"Đã tìm thấy {len(dense_results)} kết quả semantic và {len(sparse_results)} kết quả lexical.")
     if log_cb: log_cb("Đang gộp kết quả bằng Reciprocal Rank Fusion (RRF)...")
     # Step 2: Hợp nhất (Merge) bằng RRF
-    # rerank_rrf nhận list các danh sách kết quả và gộp lại
+    # Create lookups to preserve original scores for UI
+    dense_map = {c["content"]: c["score"] for c in dense_results}
+    sparse_map = {c["content"]: c["score"] for c in sparse_results}
+
     merged = rerank_rrf([dense_results, sparse_results], top_k=fetch_k)
     for item in merged:
         item["source"] = "hybrid"
+        item["semantic_score"] = dense_map.get(item["content"], 0.0)
+        item["lexical_score"] = sparse_map.get(item["content"], 0.0)
 
     # Step 3: Rerank
     if use_reranking and merged:
         if log_cb: log_cb(f"Đang chấm điểm lại (rerank) bằng mô hình {RERANK_METHOD}...")
-        # Mặc định gọi RERANK_METHOD (đã thiết lập 'cross_encoder' hay 'rrf')
-        # Gọi thẳng rerank từ task7
         final_results = rerank(query, merged, top_k=top_k, method=RERANK_METHOD)
+        for item in final_results:
+            item["final_score"] = item["score"]
     else:
         final_results = merged[:top_k]
+        for item in final_results:
+            item["final_score"] = item["score"]
 
     # Step 4: Fallback logic - ĐÁNH GIÁ THEO ĐIỂM DENSE (COSINE) GỐC
     # Tại sao không dùng best_score = final_results[0]["score"]?
