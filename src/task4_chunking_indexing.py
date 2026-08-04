@@ -114,30 +114,39 @@ def load_documents() -> list[dict]:
 
 def chunk_documents(documents: list[dict]) -> list[dict]:
     """
-    Chunk documents theo RecursiveCharacterTextSplitter.
-
+    Chunk documents theo đoạn (paragraph), kèm theo header (Title) vào mỗi đoạn.
+    
     Returns:
         List of {'content': str, 'metadata': dict} — mỗi item là 1 chunk
     """
-    from langchain_text_splitters import RecursiveCharacterTextSplitter
-
-    # Dùng recursive splitter với Vietnamese-aware separators
-    splitter = RecursiveCharacterTextSplitter(
-        chunk_size=CHUNK_SIZE,
-        chunk_overlap=CHUNK_OVERLAP,
-        separators=["\n\n", "\n", ". ", "! ", "? ", " ", ""],
-    )
-
     chunks = []
     for doc in documents:
-        splits = splitter.split_text(doc["content"])
-        for i, chunk_text in enumerate(splits):
-            if not chunk_text.strip():
+        content = doc["content"]
+        lines = content.split('\n')
+        
+        # Tìm tiêu đề (dòng bắt đầu bằng '# ')
+        title = ""
+        for line in lines:
+            if line.startswith("# "):
+                title = line[2:].strip()
+                break
+        
+        chunk_idx = 0
+        for line in lines:
+            line = line.strip()
+            # Bỏ qua dòng trống, dòng tiêu đề chính, hoặc các ký tự phân cách vô nghĩa
+            if not line or line.startswith("# ") or line == title or line == "---":
                 continue
+            
+            # Gắn header vào đầu mỗi đoạn
+            chunk_text = f"{title}\n\n{line}" if title else line
+            
             chunks.append({
                 "content": chunk_text,
-                "metadata": {**doc["metadata"], "chunk_index": i},
+                "metadata": {**doc["metadata"], "chunk_index": chunk_idx},
             })
+            chunk_idx += 1
+            
     return chunks
 
 

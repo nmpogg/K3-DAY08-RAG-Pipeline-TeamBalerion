@@ -1,4 +1,4 @@
-"""
+﻿"""
 Streamlit chatbot for the University Services RAG project.
 
 Run:
@@ -23,8 +23,8 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 
 st.set_page_config(
-    page_title="Chatbot RAG Dịch Vụ Đại Học",
-    page_icon="🎓",
+    page_title="University Services RAG Chatbot",
+    page_icon="U",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -88,11 +88,7 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
     if not sources:
         return
 
-<<<<<<< HEAD
-    with st.expander(f"Nguồn tham khảo ({len(sources)} chunks)", expanded=False):
-=======
     with st.expander(f"Nguồn tham khảo ({len(sources)} đoạn)", expanded=False):
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
         for i, source in enumerate(sources, 1):
             metadata = source.get("metadata") if isinstance(source.get("metadata"), dict) else {}
             doc_type = metadata.get("type") or metadata.get("doc_type") or "unknown"

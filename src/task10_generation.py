@@ -47,11 +47,7 @@ OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL") or os.getenv(
 OPENAI_MODEL = os.getenv("OPENAI_MODEL") or os.getenv("LLM_MODEL", "gpt-4o-mini")
 
 NOT_VERIFIED_MESSAGE = (
-<<<<<<< HEAD
     "Tôi không thể xác minh thông tin này từ nguồn dữ liệu hiện có."
-=======
-    "Tôi không thể xác minh thông tin này từ nguồn hiện có."
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
 )
 
 
@@ -63,7 +59,6 @@ SYSTEM_PROMPT = """Bạn là trợ lý AI tiếng Việt, chuyên giải đáp t
 dịch vụ và chính sách của trường đại học như học phí, học bổng, ký túc xá,
 dịch vụ thư viện và đăng ký môn học.
 
-<<<<<<< HEAD
 Quy tắc:
 1. CHỈ sử dụng thông tin từ ngữ cảnh được cung cấp. Tuyệt đối không tự bịa đặt thông tin.
 2. Mỗi thông tin thực tế được đưa ra phải kèm theo trích dẫn nguồn sử dụng các nhãn
@@ -72,16 +67,6 @@ Quy tắc:
    "Tôi không thể xác minh thông tin này từ nguồn dữ liệu hiện có."
 4. Trả lời bằng tiếng Việt với các đoạn văn rõ ràng, súc tích.
 5. Không sử dụng kiến thức bên ngoài hệ thống."""
-=======
-Rules:
-1. Use only the provided context. Do not invent facts.
-2. Every factual claim must include an inline citation using the source labels
-   shown in the context, for example [Document 1: tuition-fees-rmit].
-3. If the context does not contain enough evidence, answer exactly:
-   "Tôi không thể xác minh thông tin này từ nguồn hiện có."
-4. Answer in Vietnamese with clear, concise paragraphs.
-5. Do not use external knowledge."""
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
 
 
 # =============================================================================
