@@ -41,18 +41,18 @@ CHROMA_DIR = Path(__file__).parent.parent / "chroma_db"
 # =============================================================================
 
 # Chunking strategy: RecursiveCharacterTextSplitter
-# - CHUNK_SIZE=500: đủ ngắn để embedding hiệu quả, đủ dài để giữ ngữ cảnh
-# - CHUNK_OVERLAP=50: giảm thiểu mất thông tin ở ranh giới chunk (~10%)
+# - CHUNK_SIZE=1000: đủ dài để giữ trọn vẹn context của nhiều điều khoản pháp lý
+# - CHUNK_OVERLAP=150: có độ gối đầu để không bị cắt đứt ý giữa 2 chunk
 # - "recursive": an toàn cho cả văn bản pháp lý và bài viết tiếng Việt
 CHUNK_SIZE = 500
-CHUNK_OVERLAP = 50
+CHUNK_OVERLAP = 150
 CHUNKING_METHOD = "recursive"
 
 # Embedding model: all-MiniLM-L6-v2
 # - Nhẹ (384 dim), nhanh, không cần GPU
 # - Phù hợp demo/lab; có thể đổi sang BAAI/bge-m3 cho multilingual tốt hơn
-EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
-EMBEDDING_DIM = 384
+EMBEDDING_MODEL = "keepitreal/vietnamese-sbert"
+EMBEDDING_DIM = 768
 
 # Vector store: ChromaDB — local persistent, không cần Docker, dễ dùng
 VECTOR_STORE = "chromadb"
@@ -114,11 +114,20 @@ def load_documents() -> list[dict]:
 
 def chunk_documents(documents: list[dict]) -> list[dict]:
     """
-    Chunk documents theo đoạn (paragraph), kèm theo header (Title) vào mỗi đoạn.
+    Chunk documents sử dụng RecursiveCharacterTextSplitter với kích thước lớn và có overlap,
+    đồng thời vẫn giữ logic chèn header (Title) vào đầu mỗi chunk.
     
     Returns:
         List of {'content': str, 'metadata': dict} — mỗi item là 1 chunk
     """
+    from langchain_text_splitters import RecursiveCharacterTextSplitter
+    
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=CHUNK_SIZE,
+        chunk_overlap=CHUNK_OVERLAP,
+        separators=["\n\n", "\n", " ", ""]
+    )
+    
     chunks = []
     for doc in documents:
         content = doc["content"]
@@ -130,16 +139,18 @@ def chunk_documents(documents: list[dict]) -> list[dict]:
             if line.startswith("# "):
                 title = line[2:].strip()
                 break
+                
+        # Split text thành các chunks có overlap
+        raw_chunks = splitter.split_text(content)
         
         chunk_idx = 0
-        for line in lines:
-            line = line.strip()
-            # Bỏ qua dòng trống, dòng tiêu đề chính, hoặc các ký tự phân cách vô nghĩa
-            if not line or line.startswith("# ") or line == title or line == "---":
+        for rc in raw_chunks:
+            rc = rc.strip()
+            if not rc or rc == title or rc.startswith("# " + title):
                 continue
-            
-            # Gắn header vào đầu mỗi đoạn
-            chunk_text = f"{title}\n\n{line}" if title else line
+                
+            # Gắn header vào đầu mỗi chunk để model không mất ngữ cảnh gốc
+            chunk_text = f"{title}\n\n{rc}" if (title and not rc.startswith(title)) else rc
             
             chunks.append({
                 "content": chunk_text,
@@ -219,16 +230,16 @@ def run_pipeline():
     print("=" * 50)
 
     docs = load_documents()
-    print(f"\n✓ Loaded {len(docs)} documents")
+    print(f"\n[OK] Loaded {len(docs)} documents")
 
     chunks = chunk_documents(docs)
-    print(f"✓ Created {len(chunks)} chunks")
+    print(f"[OK] Created {len(chunks)} chunks")
 
     chunks = embed_chunks(chunks)
-    print(f"✓ Embedded {len(chunks)} chunks")
+    print(f"[OK] Embedded {len(chunks)} chunks")
 
     index_to_vectorstore(chunks)
-    print("✓ Indexed to vector store")
+    print("[OK] Indexed to vector store")
 
 
 if __name__ == "__main__":

@@ -69,8 +69,38 @@ Xem code mẫu (DeepEval/RAGAS/TruLens) chi tiết trong `README.md` gốc mục
 
 ## Kiến Trúc Hệ Thống
 
-```
-[Vẽ diagram kiến trúc ở đây]
+```mermaid
+graph TD
+    User([Người dùng]) --> UI[Giao diện Chatbot<br>Streamlit]
+    
+    subgraph Data Pipeline
+        Doc[PDF, Bài Báo] --> T3[MarkItDown<br>Task 3] --> MD[Markdown Files]
+        MD --> T4[Chunking & Indexing<br>Task 4]
+        T4 --> VectorDB[(ChromaDB)]
+        MD --> T6[BM25 Indexing<br>Task 6]
+        T6 --> BM25[(Lexical DB)]
+    end
+    
+    subgraph Retrieval Pipeline - Task 9
+        UI -->|Query| T5[Semantic Search<br>Task 5]
+        UI -->|Query| T6S[Lexical Search<br>Task 6]
+        T5 <--> VectorDB
+        T6S <--> BM25
+        T5 --> RRF[Reranking RRF<br>Task 7]
+        T6S --> RRF
+        RRF --> Check{Score < 0.2?}
+        Check -->|Yes| T8[Fallback Vectorless<br>Task 8]
+        T8 -.-> MD
+        Check -->|No| OutputR[Top K Context]
+    end
+    
+    subgraph Generation - Task 10
+        OutputR --> LLM[LLM API<br>OpenRouter]
+        T8 --> LLM
+        LLM --> Formatter[Tạo câu trả lời & Citation]
+    end
+    
+    Formatter --> UI
 ```
 
 ---
@@ -79,10 +109,10 @@ Xem code mẫu (DeepEval/RAGAS/TruLens) chi tiết trong `README.md` gốc mục
 
 | Thành viên | MSSV | Nhiệm vụ | Trạng thái |
 |-----------|------|----------|------------|
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| Nguyễn Văn Đại | 2A202601245 | Task 1 (Data Legal), Task 6 (Lexical Search) | Hoàn thành |
+| Trần Hoàng Vũ | 2A202602000 | Task 2 (Data News), Task 8 (Fallback Vectorless) | Hoàn thành |
+| Ngô Minh Phong | 2A202602025 | Task 4, 5, 7, 9 (Core Retrieval, Indexing, Hybrid, Rerank) | Hoàn thành |
+| Nguyễn Thùy Trang | 2A202601559 | Task 3 (Markdown Convert), Task 10 (Generation & UI) | Hoàn thành |
 
 ---
 

@@ -135,7 +135,7 @@ def run_rag_case(item: dict[str, Any], config: EvalConfig, top_k: int) -> dict[s
 def build_ragas_dataset(
     golden_dataset: list[dict[str, Any]], config: EvalConfig, top_k: int
 ) -> tuple[Any, list[dict[str, Any]]]:
-    from datasets import Dataset
+    from datasets import Dataset, Features, Sequence, Value
 
     rows: list[dict[str, Any]] = []
     eval_data = {
@@ -173,7 +173,14 @@ def build_ragas_dataset(
             }
         )
 
-    return Dataset.from_dict(eval_data), rows
+    features = Features({
+        "question": Value("string"),
+        "answer": Value("string"),
+        "contexts": Sequence(Value("string")),
+        "ground_truth": Value("string"),
+    })
+
+    return Dataset.from_dict(eval_data, features=features), rows
 
 
 def _configure_ragas_metrics(metrics: list[Any]) -> list[Any]:
@@ -226,10 +233,24 @@ def evaluate_with_ragas(dataset: Any) -> tuple[dict[str, float], list[dict[str, 
     from ragas import evaluate
     from ragas.metrics import answer_relevancy, context_precision, context_recall, faithfulness
 
-    metrics = _configure_ragas_metrics(
-        [faithfulness, answer_relevancy, context_recall, context_precision]
-    )
-    result = evaluate(dataset, metrics=metrics)
+    active_metrics = [faithfulness, context_recall, context_precision]
+    if os.getenv("OPENAI_API_KEY") and os.getenv("OPENAI_API_KEY") != "dummy":
+        active_metrics.append(answer_relevancy)
+
+    metrics = _configure_ragas_metrics(active_metrics)
+    
+    # Ragas initializes default OpenAI embeddings even if metrics don't use them.
+    # Set a dummy key to prevent initialization crash if missing.
+    original_key = os.getenv("OPENAI_API_KEY")
+    if not original_key:
+        os.environ["OPENAI_API_KEY"] = "dummy"
+
+    try:
+        result = evaluate(dataset, metrics=metrics)
+    finally:
+        if not original_key and "OPENAI_API_KEY" in os.environ:
+            del os.environ["OPENAI_API_KEY"]
+
     frame = result.to_pandas()
 
     scores: dict[str, float] = {}

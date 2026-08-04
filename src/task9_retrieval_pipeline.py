@@ -38,9 +38,9 @@ from .task8_pageindex_vectorless import pageindex_search
 # TODO: Calibrate threshold này bằng cách tự đo điểm cosine của semantic_search
 # cho câu hỏi liên quan vs câu hỏi lạc đề (xem ghi chú ở trên) — ĐỪNG copy nguyên
 # giá trị mẫu, mỗi corpus/embedding model sẽ cho khoảng điểm khác nhau.
-SCORE_THRESHOLD = 0.3   # Nếu best score (cosine gốc) < threshold → fallback PageIndex
+SCORE_THRESHOLD = 0.1   # Nếu best score (cosine gốc) < threshold → fallback PageIndex
 DEFAULT_TOP_K = 5
-RERANK_METHOD = "rrf"  # "cross_encoder" | "mmr" | "rrf"
+RERANK_METHOD = "cross_encoder"  # "cross_encoder" | "mmr" | "rrf"
 
 
 def retrieve(
@@ -48,6 +48,8 @@ def retrieve(
     top_k: int = DEFAULT_TOP_K,
     score_threshold: float = SCORE_THRESHOLD,
     use_reranking: bool = True,
+    use_semantic: bool = True,
+    use_lexical: bool = True,
     log_cb=None
 ) -> list[dict]:
     """
@@ -83,17 +85,24 @@ def retrieve(
     # Step 1: Song song chạy semantic + lexical
     # Lấy top_k * 2 để có dư dả candidate cho reranking
     fetch_k = top_k * 2
-    dense_results = semantic_search(query, top_k=fetch_k)
-    sparse_results = lexical_search(query, top_k=fetch_k)
+    dense_results = semantic_search(query, top_k=fetch_k) if use_semantic else []
+    sparse_results = lexical_search(query, top_k=fetch_k) if use_lexical else []
 
     if log_cb: log_cb(f"Đã tìm thấy {len(dense_results)} kết quả semantic và {len(sparse_results)} kết quả lexical.")
-    if log_cb: log_cb("Đang gộp kết quả bằng Reciprocal Rank Fusion (RRF)...")
-    # Step 2: Hợp nhất (Merge) bằng RRF
+    if log_cb: log_cb("Đang gộp kết quả từ Semantic và Lexical...")
+    # Step 2: Hợp nhất (Merge) đơn giản (loại bỏ trùng lặp)
     # Create lookups to preserve original scores for UI
     dense_map = {c["content"]: c["score"] for c in dense_results}
     sparse_map = {c["content"]: c["score"] for c in sparse_results}
 
-    merged = rerank_rrf([dense_results, sparse_results], top_k=fetch_k)
+    merged_dict = {}
+    for item in dense_results + sparse_results:
+        content = item["content"]
+        if content not in merged_dict:
+            merged_dict[content] = item.copy()
+
+    merged = list(merged_dict.values())
+
     for item in merged:
         item["source"] = "hybrid"
         item["semantic_score"] = dense_map.get(item["content"], 0.0)
@@ -118,7 +127,7 @@ def retrieve(
     best_dense_score = dense_results[0]["score"] if dense_results else 0.0
 
     if best_dense_score < score_threshold:
-        msg = f"⚠ Điểm Semantic cao nhất ({best_dense_score:.3f}) < ngưỡng ({score_threshold}). Đang Fallback sang PageIndex..."
+        msg = f"[!] Điểm Semantic cao nhất ({best_dense_score:.3f}) < ngưỡng ({score_threshold}). Đang Fallback sang PageIndex..."
         print(f"  {msg}")
         if log_cb: log_cb(msg)
         
@@ -127,8 +136,8 @@ def retrieve(
             if log_cb: log_cb("Đã lấy được kết quả từ PageIndex.")
             return fallback
         # Nếu fallback cũng không ra gì, đành trả về kết quả hybrid rác
-        if log_cb: log_cb("⚠ PageIndex không trả về kết quả. Tiếp tục dùng kết quả RAG cơ bản.")
-        print("  ⚠ PageIndex fallback returned empty, returning hybrid results.")
+        if log_cb: log_cb("[!] PageIndex không trả về kết quả. Tiếp tục dùng kết quả RAG cơ bản.")
+        print("  [!] PageIndex fallback returned empty, returning hybrid results.")
 
     if log_cb: log_cb(f"Hoàn tất truy xuất. Chọn được {len(final_results[:top_k])} chunks phù hợp nhất.")
     return final_results[:top_k]

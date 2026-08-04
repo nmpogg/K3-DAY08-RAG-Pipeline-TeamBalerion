@@ -12,6 +12,11 @@ import sys
 from pathlib import Path
 from typing import Any
 
+# Fix PyTorch/OpenMP hard crash on Windows in Streamlit
+os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+# Fix HuggingFace Tokenizers thread crash
+os.environ["TOKENIZERS_PARALLELISM"] = "false"
+
 import streamlit as st
 from dotenv import load_dotenv
 
@@ -31,13 +36,16 @@ st.set_page_config(
 
 
 SUGGESTIONS = [
-    "Học phí tại RMIT Vietnam được thanh toán như thế nào?",
-    "Điều kiện xin học bổng Academic Achievement là gì?",
-    "Trường có hỗ trợ chỗ ở cho sinh viên không?",
-    "Làm sao để đặt phòng học nhóm ở thư viện?",
-    "Cách đăng ký học phần qua myRMIT như thế nào?",
-    "Mức học bổng cấp cho một học sinh là bao nhiêu ?",
-    "Xét tuyển theo HSA áp dụng cho thí sinh nào ?",
+    "Đại học Công nghệ (ĐHQGHN) tuyển sinh năm 2026 có những phương thức nào?",
+    "Điểm IELTS 6.5 được quy đổi thành bao nhiêu điểm môn tiếng Anh?",
+    "Điều kiện để sinh viên được nhận học bổng khuyến khích học tập là gì?",
+    "Học bổng tài trợ từ các tổ chức được ưu tiên phân bổ như thế nào?",
+    "Quy định về xử lý hành vi đạo văn trong liêm chính học thuật?",
+    "Hội đồng xử lý vi phạm liêm chính học thuật bao gồm những thành viên nào?",
+    "Mức học bổng cấp cho một sinh viên xuất sắc là bao nhiêu?",
+    "Đoàn sinh viên tham quan Hàn Quốc đã đến những tổ chức quốc tế nào?",
+    "Sinh viên học được gì từ chuyến tham quan Trung tâm R&D của POSCO?",
+    "Bài giảng về lãnh đạo và phát triển bền vững do giảng viên trường nào giảng dạy?",
 ]
 
 
@@ -109,7 +117,16 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
             st.code(content[:900] + ("..." if len(content) > 900 else ""), language="text")
 
 
-def answer_query(query: str, top_k: int, use_history: bool, temperature: float, status_container) -> dict[str, Any]:
+def answer_query(
+    query: str, 
+    top_k: int, 
+    use_history: bool, 
+    temperature: float, 
+    use_semantic: bool, 
+    use_lexical: bool, 
+    use_reranking: bool, 
+    status_container
+) -> dict[str, Any]:
     from src.task10_generation import generate_with_citation
 
     effective_query = build_query_with_history(query) if use_history else query
@@ -121,6 +138,9 @@ def answer_query(query: str, top_k: int, use_history: bool, temperature: float, 
         effective_query, 
         top_k=top_k, 
         temperature=temperature,
+        use_semantic=use_semantic,
+        use_lexical=use_lexical,
+        use_reranking=use_reranking,
         log_cb=log_cb
     )
 
@@ -141,6 +161,12 @@ def render_sidebar() -> tuple[int, bool, float]:
         top_k = st.slider("Số đoạn tài liệu đưa vào LLM", min_value=1, max_value=10, value=5)
         temperature = st.slider("Độ sáng tạo (Temperature)", min_value=0.0, max_value=1.0, value=0.3, step=0.1)
         use_history = st.toggle("Dùng lịch sử hội thoại cho câu hỏi tiếp nối", value=True)
+        
+        st.divider()
+        st.subheader("Pipeline Cấu hình")
+        use_semantic = st.toggle("Bật Semantic Search", value=True)
+        use_lexical = st.toggle("Bật Lexical Search", value=True)
+        use_reranking = st.toggle("Bật Reranking (RRF)", value=True)
 
         provider, model = llm_status()
         st.caption(f"LLM: {provider}")
@@ -154,7 +180,7 @@ def render_sidebar() -> tuple[int, bool, float]:
         st.divider()
         st.caption("Pipeline: Task 9 retrieval -> Task 10 generation with citation")
 
-    return top_k, use_history, temperature
+    return top_k, use_history, temperature, use_semantic, use_lexical, use_reranking
 
 
 def render_history() -> None:
@@ -173,7 +199,7 @@ def render_history() -> None:
 
 def main() -> None:
     init_state()
-    top_k, use_history, temperature = render_sidebar()
+    top_k, use_history, temperature, use_semantic, use_lexical, use_reranking = render_sidebar()
 
     st.title("Chatbot RAG Dịch Vụ Đại Học")
     st.caption("Hỏi đáp dựa trên tài liệu chính sách và dịch vụ đại học, có citation và nguồn tham khảo.")
@@ -195,7 +221,16 @@ def main() -> None:
     with st.chat_message("assistant"):
         with st.status("Đang truy vấn tài liệu và sinh câu trả lời...", expanded=True) as status:
             try:
-                response = answer_query(query, top_k=top_k, use_history=use_history, temperature=temperature, status_container=status)
+                response = answer_query(
+                    query, 
+                    top_k=top_k, 
+                    use_history=use_history, 
+                    temperature=temperature, 
+                    use_semantic=use_semantic,
+                    use_lexical=use_lexical,
+                    use_reranking=use_reranking,
+                    status_container=status
+                )
                 answer = response.get("answer") or "Không có câu trả lời."
                 sources = response.get("sources", [])
                 meta = {
@@ -205,7 +240,9 @@ def main() -> None:
                 }
                 status.update(label="Hoàn tất xử lý!", state="complete", expanded=False)
             except Exception as exc:
-                answer = f"Lỗi khi chạy chatbot: {exc}"
+                import traceback
+                error_trace = traceback.format_exc()
+                answer = f"Lỗi khi chạy chatbot: {exc}\n\n```python\n{error_trace}\n```"
                 sources = []
                 meta = {"retrieval_source": "error", "llm_provider": "none", "llm_model": "none"}
                 status.update(label="Đã xảy ra lỗi!", state="error")

@@ -62,10 +62,10 @@ dịch vụ thư viện và đăng ký môn học.
 Quy tắc:
 1. CHỈ sử dụng thông tin từ ngữ cảnh được cung cấp. Tuyệt đối không tự bịa đặt thông tin.
 2. Mỗi thông tin thực tế được đưa ra phải kèm theo trích dẫn nguồn sử dụng các nhãn
-   trong ngữ cảnh được cung cấp, ví dụ: [Document 1: hoc-phi].
+   trong ngữ cảnh được cung cấp.
 3. Nếu ngữ cảnh không có đủ thông tin để trả lời câu hỏi, hãy trả lời chính xác câu sau:
    "Tôi không thể xác minh thông tin này từ nguồn dữ liệu hiện có."
-4. Trả lời bằng tiếng Việt với các đoạn văn rõ ràng, súc tích.
+4. Trả lời bằng tiếng Việt đầy đủ thông tin.
 5. Không sử dụng kiến thức bên ngoài hệ thống."""
 
 
@@ -212,13 +212,27 @@ def _call_llm(system_prompt: str, user_message: str, temperature: float = TEMPER
 # GENERATION
 # =============================================================================
 
-def _retrieve_context(query: str, top_k: int, log_cb=None) -> list[dict]:
+def _retrieve_context(
+    query: str, 
+    top_k: int, 
+    use_semantic: bool = True, 
+    use_lexical: bool = True, 
+    use_reranking: bool = True, 
+    log_cb=None
+) -> list[dict]:
     try:
         from .task9_retrieval_pipeline import retrieve
     except ImportError:
         from src.task9_retrieval_pipeline import retrieve
 
-    return retrieve(query, top_k=top_k, log_cb=log_cb)
+    return retrieve(
+        query, 
+        top_k=top_k, 
+        use_semantic=use_semantic, 
+        use_lexical=use_lexical, 
+        use_reranking=use_reranking, 
+        log_cb=log_cb
+    )
 
 
 def generate_with_citation(
@@ -227,6 +241,9 @@ def generate_with_citation(
     context_chunks: list[dict] | None = None,
     log_cb=None,
     temperature: float = TEMPERATURE,
+    use_semantic: bool = True,
+    use_lexical: bool = True,
+    use_reranking: bool = True,
 ) -> dict[str, Any]:
     """
     End-to-end RAG generation with citations.
@@ -251,12 +268,20 @@ def generate_with_citation(
     if log_cb: log_cb(f"Bắt đầu quy trình RAG cho câu hỏi: '{query}'")
 
     if context_chunks is None:
-        try:
-            chunks = _retrieve_context(query, top_k=top_k, log_cb=log_cb)
-        except NotImplementedError:
-            chunks = []
+        if log_cb:
+            log_cb(f"Retrieving top {top_k} chunks cho câu hỏi: '{query}'")
+        chunks = _retrieve_context(
+            query, 
+            top_k=top_k, 
+            use_semantic=use_semantic, 
+            use_lexical=use_lexical, 
+            use_reranking=use_reranking, 
+            log_cb=log_cb
+        )
+        retrieval_source = "task9"
     else:
         chunks = list(context_chunks)
+        retrieval_source = "manual"
 
     if not chunks:
         if log_cb: log_cb("Không tìm thấy ngữ cảnh nào, trả về câu trả lời mặc định.")
