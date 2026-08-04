@@ -1,17 +1,209 @@
 [
   {
-    "question": "Học phí hàng năm của chương trình Business tại RMIT Vietnam là bao nhiêu?",
-    "expected_answer": "Khoảng 375.840.000 VND mỗi năm (tùy chương trình cụ thể).",
-    "expected_context": "Trang Tuition Fees, mục Undergraduate Programs"
+    "id": "admission_001",
+    "category": "admission",
+    "question": "Mã cơ sở đào tạo trong tuyển sinh của Trường Đại học Công nghệ, ĐHQGHN là gì và trường đặt trụ sở chính ở đâu?",
+    "expected_answer": "Mã cơ sở đào tạo trong tuyển sinh của Trường Đại học Công nghệ, ĐHQGHN là QHI. Trụ sở được nêu tại Nhà E3, 144 Xuân Thủy, Cầu Giấy, Hà Nội.",
+    "expected_context": "Thông tin chung tuyển sinh ĐHCQ năm 2026: tên cơ sở đào tạo, mã QHI, địa chỉ Nhà E3, 144 Xuân Thủy, Cầu Giấy, Hà Nội.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["QHI", "Nhà E3", "144 Xuân Thủy", "Cầu Giấy", "Hà Nội"]
   },
   {
-    "question": "Học phí được thanh toán theo hình thức nào?",
-    "expected_answer": "Thanh toán theo từng học kỳ, tính theo từng môn học đã đăng ký.",
-    "expected_context": "Trang Tuition Fees, mục Payment Structure"
+    "id": "admission_002",
+    "category": "admission",
+    "question": "Thí sinh dự tuyển đại học chính quy năm 2026 của Trường ĐHCN phải đáp ứng những điều kiện cơ bản nào?",
+    "expected_answer": "Thí sinh phải thuộc nhóm đã được công nhận tốt nghiệp THPT/trung học nghề hoặc có bằng trung cấp cùng nhóm ngành và hoàn thành đủ kiến thức văn hóa THPT; đồng thời phải đạt ngưỡng đầu vào, có đủ sức khỏe học tập và có đủ thông tin cá nhân, hồ sơ dự tuyển theo quy định.",
+    "expected_context": "Mục II.1 Đối tượng, điều kiện dự tuyển trong thông tin tuyển sinh ĐHCQ năm 2026.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["tốt nghiệp THPT", "bằng tốt nghiệp trung cấp", "đạt ngưỡng đầu vào", "đủ sức khoẻ", "hồ sơ dự tuyển"]
   },
   {
-    "question": "Trường có cung cấp ký túc xá trong khuôn viên không?",
-    "expected_answer": "Không — trường không cung cấp chỗ ở trong khuôn viên, nhưng có đội ngũ hỗ trợ sinh viên tìm chỗ ở gần trường.",
-    "expected_context": "Trang Accommodation Services"
+    "id": "admission_003",
+    "category": "admission",
+    "question": "Năm 2026 Trường ĐHCN sử dụng những phương thức xét tuyển nào?",
+    "expected_answer": "Trường ĐHCN xét tuyển bằng xét tuyển thẳng/ưu tiên xét tuyển, kết quả thi tốt nghiệp THPT năm 2026, kết quả thi đánh giá năng lực HSA do ĐHQGHN tổ chức và kết quả kỳ thi chuẩn hóa SAT.",
+    "expected_context": "Mục 2.2 Phương thức tuyển sinh liệt kê xét tuyển thẳng, THPT, HSA và SAT.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["xét tuyển thẳng", "THPT năm 2026", "HSA", "SAT", "ĐHQGHN"]
+  },
+  {
+    "id": "admission_004",
+    "category": "admission",
+    "question": "Tỷ lệ chỉ tiêu cho xét tuyển thẳng và xét tuyển theo kế hoạch chung của Bộ GD&ĐT là bao nhiêu?",
+    "expected_answer": "Theo bảng phương thức tuyển sinh, xét tuyển thẳng chiếm 5% và xét tuyển theo kế hoạch chung của Bộ GD&ĐT chiếm 95%. Các phương thức THPT, HSA và SAT nằm trong nhóm 95%.",
+    "expected_context": "Bảng phương thức tuyển sinh: Xét tuyển thẳng 5%, xét tuyển theo kế hoạch chung của Bộ GD&ĐT 95%.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["Xét tuyển thẳng", "5%", "kế hoạch chung", "95%", "THPT", "HSA", "SAT"]
+  },
+  {
+    "id": "admission_005",
+    "category": "admission",
+    "question": "Các tổ hợp môn xét tuyển THPT năm 2026 áp dụng cho tất cả các ngành là gì, và ngành nào được thêm tổ hợp A02?",
+    "expected_answer": "Các tổ hợp A00 (Toán, Lý, Hóa), A01 (Toán, Lý, Anh) và X06 (Toán, Lý, Tin) áp dụng cho tất cả các ngành. Tổ hợp A02 (Toán, Lý, Sinh) áp dụng thêm cho Công nghệ nông nghiệp và Công nghệ sinh học.",
+    "expected_context": "Bảng tổ hợp môn xét tuyển và ghi chú các dòng dữ liệu chỉ tiêu tuyển sinh 2026.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["A00", "A01", "X06", "A02", "Công nghệ nông nghiệp", "Công nghệ sinh học"]
+  },
+  {
+    "id": "admission_006",
+    "category": "admission",
+    "question": "Điểm thi HSA và SAT được dùng xét tuyển trong thời hạn bao lâu?",
+    "expected_answer": "Điểm thi HSA và SAT được áp dụng nếu còn thời hạn sử dụng 2 năm kể từ ngày thi và đạt ngưỡng đầu vào do Trường ĐHCN quy định đối với từng ngành xét tuyển.",
+    "expected_context": "Mục 2.2.2 và 2.2.3 về xét tuyển theo HSA và SAT.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["HSA", "SAT", "2 năm kể từ ngày thi", "ngưỡng đầu vào"]
+  },
+  {
+    "id": "admission_007",
+    "category": "admission",
+    "question": "IELTS Academic 7.0 được quy đổi thành bao nhiêu điểm tiếng Anh và được cộng khuyến khích bao nhiêu điểm theo thang 30?",
+    "expected_answer": "IELTS Academic 7.0 được quy đổi thành 9,5 điểm theo thang điểm 10. Trong bảng cộng điểm khuyến khích, IELTS 7.0-8.0 thuộc bậc 5 và được cộng 1,25 điểm theo thang điểm 30.",
+    "expected_context": "Bảng quy đổi IELTS/TOEFL sang thang điểm 10 và bảng cộng điểm khuyến khích chứng chỉ tiếng Anh quốc tế.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["IELTS Academic", "7.0", "9,5", "1,25", "Bậc 5"]
+  },
+  {
+    "id": "admission_008",
+    "category": "admission",
+    "question": "Tổng chỉ tiêu tuyển sinh đại học chính quy năm 2026 của Trường ĐHCN là bao nhiêu và địa điểm đào tạo ở đâu?",
+    "expected_answer": "Tổng số lượng tuyển sinh là 4020. Địa điểm đào tạo được nêu là Hòa Lạc, Thạch Thất, Hà Nội.",
+    "expected_context": "Mục 4 Số lượng tuyển sinh nêu tổng số lượng tuyển sinh 4020, mã trường QHI, địa điểm đào tạo Hòa Lạc, Thạch Thất, Hà Nội.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["4020", "Hòa Lạc", "Thạch Thất", "Hà Nội", "Mã trường QHI"]
+  },
+  {
+    "id": "admission_009",
+    "category": "admission",
+    "question": "Chỉ tiêu năm 2026 của các mã CN1, CN9 và CN12 lần lượt là bao nhiêu?",
+    "expected_answer": "CN1 Công nghệ thông tin có 460 chỉ tiêu, CN9 Công nghệ kỹ thuật điện tử - viễn thông có 480 chỉ tiêu, và CN12 Trí tuệ nhân tạo có 320 chỉ tiêu.",
+    "expected_context": "Bảng chỉ tiêu tuyển sinh đại học chính quy năm 2026 và dòng dữ liệu chỉ tiêu tuyển sinh theo từng mã xét tuyển.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["CN1", "460", "CN9", "480", "CN12", "320"]
+  },
+  {
+    "id": "admission_010",
+    "category": "admission",
+    "question": "Thí sinh đăng ký nguyện vọng xét tuyển THPT trên hệ thống trong khoảng thời gian nào?",
+    "expected_answer": "Với xét tuyển bằng kết quả thi tốt nghiệp THPT, thí sinh đăng ký nguyện vọng trên hệ thống theo kế hoạch chung của Bộ GD&ĐT từ ngày 2/7/2026 đến 17h00 ngày 14/7/2026.",
+    "expected_context": "Mục 6 Tổ chức tuyển sinh, phần xét tuyển bằng kết quả thi tốt nghiệp THPT.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["2/7/2026", "17h00", "14/7/2026", "thi tốt nghiệp THPT", "đăng ký nguyện vọng"]
+  },
+  {
+    "id": "admission_011",
+    "category": "admission",
+    "question": "Thí sinh được đăng ký tối đa bao nhiêu nguyện vọng và nếu trúng tuyển nhiều nguyện vọng thì được công nhận theo nguyện vọng nào?",
+    "expected_answer": "Thí sinh được đăng ký tối đa 15 nguyện vọng. Nếu nhiều nguyện vọng đủ điều kiện trúng tuyển, thí sinh chỉ được công nhận trúng tuyển và gọi nhập học theo nguyện vọng cao nhất.",
+    "expected_context": "Mục 6.2 lưu ý về đăng ký xét tuyển: tối đa 15 nguyện vọng, sắp xếp ưu tiên từ cao xuống thấp, công nhận theo nguyện vọng cao nhất.",
+    "expected_source": "data/standardized/legal/Thong-tin-tuyen-sinh-DHCQ-nam-2026-cap-nhat.md",
+    "evidence_keywords": ["tối đa 15 nguyện vọng", "thứ tự ưu tiên", "nguyện vọng cao nhất"]
+  },
+  {
+    "id": "scholarship_001",
+    "category": "scholarship",
+    "question": "Sinh viên đại học hệ chính quy cần đáp ứng điều kiện gì để được xét học bổng khuyến khích học tập?",
+    "expected_answer": "Sinh viên cần có kết quả học tập và rèn luyện đạt từ loại khá trở lên, đồng thời không bị kỷ luật từ mức khiển trách trở lên trong kỳ xét cấp học bổng.",
+    "expected_context": "Điều 5, mục 3.1 Đối tượng, tiêu chí học bổng cho sinh viên đại học hệ chính quy.",
+    "expected_source": "data/standardized/legal/Hoc-bong.md",
+    "evidence_keywords": ["kết quả học tập", "rèn luyện", "loại khá trở lên", "không bị kỷ luật", "khiển trách"]
+  },
+  {
+    "id": "scholarship_002",
+    "category": "scholarship",
+    "question": "Nguồn học bổng khuyến khích học tập được bố trí tối thiểu bao nhiêu phần trăm từ nguồn thu học phí?",
+    "expected_answer": "Nguồn học bổng khuyến khích học tập được bố trí tối thiểu 8% nguồn thu học phí.",
+    "expected_context": "Điều 5, mục 3.3 Nguồn học bổng: học bổng KKHT được bố trí tối thiểu 8% nguồn thu học phí.",
+    "expected_source": "data/standardized/legal/Hoc-bong.md",
+    "evidence_keywords": ["Nguồn học bổng", "KKHT", "tối thiểu 8%", "nguồn thu học phí"]
+  },
+  {
+    "id": "scholarship_003",
+    "category": "scholarship",
+    "question": "Học bổng khuyến khích học tập cho sinh viên đại học hệ chính quy được cấp trong bao lâu và sinh viên phải hoàn thành tối thiểu bao nhiêu tín chỉ ở học kỳ xét?",
+    "expected_answer": "Học bổng được cấp theo từng học kỳ và cấp 10 tháng trong năm học. Tại học kỳ xét học bổng, sinh viên phải hoàn thành ít nhất 15 tín chỉ, trừ trường hợp đặc biệt do Hiệu trưởng đơn vị đào tạo quyết định.",
+    "expected_context": "Điều 5, mục 3.4.c về trình tự xét, cấp học bổng cho sinh viên đại học hệ chính quy.",
+    "expected_source": "data/standardized/legal/Hoc-bong.md",
+    "evidence_keywords": ["cấp theo từng học kỳ", "10 tháng", "15 tín chỉ", "Hiệu trưởng"]
+  },
+  {
+    "id": "scholarship_004",
+    "category": "scholarship",
+    "question": "Chương trình học bổng cho các ngành khoa học cơ bản có bao nhiêu ngành, tối thiểu bao nhiêu suất mỗi ngành mỗi khóa và mức hỗ trợ gồm những gì?",
+    "expected_answer": "Chương trình triển khai cho 18 ngành, gồm 9 ngành khoa học tự nhiên và 9 ngành khoa học xã hội. Số suất tối thiểu là 05 suất/ngành/khóa học. Mức học bổng gồm miễn học phí, bố trí chỗ ở ký túc xá cho cả khóa học 4 năm và hỗ trợ sinh hoạt phí tối thiểu 2 triệu đồng/tháng trong năm thứ nhất và các năm tiếp theo nếu duy trì học lực giỏi trở lên.",
+    "expected_context": "Điều 7 Học bổng cho các ngành khoa học cơ bản: ngành triển khai, số suất và mức học bổng.",
+    "expected_source": "data/standardized/legal/Hoc-bong.md",
+    "evidence_keywords": ["18 ngành", "05 suất/ngành/khóa học", "miễn học phí", "ký túc xá", "2 triệu đồng/tháng"]
+  },
+  {
+    "id": "scholarship_005",
+    "category": "scholarship",
+    "question": "Trong một năm học, học sinh sinh viên có được nhận nhiều học bổng tài trợ do ĐHQGHN hoặc đơn vị quản lý không?",
+    "expected_answer": "Nguyên tắc chung là trong một năm học, mỗi học sinh, sinh viên chỉ được nhận 01 học bổng tài trợ do ĐHQGHN hoặc các đơn vị quản lý; trường hợp đặc biệt do Giám đốc ĐHQGHN hoặc Hiệu trưởng quyết định. Tuy nhiên, người đã nhận học bổng khuyến khích học tập hoặc học bổng chính sách nếu đủ điều kiện vẫn được xét cấp học bổng tài trợ trong năm học.",
+    "expected_context": "Điều 10 Nguyên tắc xét, cấp học bổng tài trợ của đối tác.",
+    "expected_source": "data/standardized/legal/Hoc-bong.md",
+    "evidence_keywords": ["01 học bổng tài trợ", "trường hợp đặc biệt", "Giám đốc ĐHQGHN", "Hiệu trưởng", "học bổng khuyến khích học tập"]
+  },
+  {
+    "id": "integrity_001",
+    "category": "academic_integrity",
+    "question": "Liêm chính học thuật được định nghĩa như thế nào trong quy định của Trường ĐHCN?",
+    "expected_answer": "Liêm chính học thuật là hành vi trung thực, công bằng, minh bạch và trách nhiệm trong các hoạt động đào tạo và khoa học công nghệ.",
+    "expected_context": "Điều 4 Giải thích từ ngữ, khoản 1 về liêm chính học thuật.",
+    "expected_source": "data/standardized/legal/Quy-dinh-liem-chinh-hoc-thuat.md",
+    "evidence_keywords": ["Liêm chính học thuật", "trung thực", "công bằng", "minh bạch", "trách nhiệm"]
+  },
+  {
+    "id": "integrity_002",
+    "category": "academic_integrity",
+    "question": "Quy định nghiêm cấm những hành vi đạo văn nào?",
+    "expected_answer": "Các hành vi đạo văn bị nghiêm cấm gồm cố ý sao chép hoặc sử dụng ý tưởng của người khác khi chưa được đồng ý; sao chép, trích đoạn hoặc dịch thuật kết quả nghiên cứu của người khác mà không trích dẫn nguồn thích hợp; và trích dẫn thông tin sai lệch, không chuẩn xác về tác giả hoặc nguồn thông tin.",
+    "expected_context": "Điều 6 Nghiêm cấm các hành vi đạo văn, gian lận.",
+    "expected_source": "data/standardized/legal/Quy-dinh-liem-chinh-hoc-thuat.md",
+    "evidence_keywords": ["đạo văn", "sao chép", "ý tưởng của người khác", "không trích dẫn nguồn", "trích dẫn thông tin sai lệch"]
+  },
+  {
+    "id": "integrity_003",
+    "category": "academic_integrity",
+    "question": "Đơn vị nào là đầu mối tiếp nhận và xử lý vi phạm liêm chính học thuật trong hoạt động KHCN và trong hoạt động đào tạo?",
+    "expected_answer": "Phòng Khoa học Công nghệ và Hợp tác phát triển là đầu mối tiếp nhận và xử lý thông tin vi phạm trong hoạt động KHCN. Phòng Đào tạo là đầu mối tiếp nhận và xử lý thông tin vi phạm trong hoạt động đào tạo.",
+    "expected_context": "Điều 13 Trách nhiệm xử lý hành vi vi phạm liêm chính trong học thuật tại Trường ĐHCN.",
+    "expected_source": "data/standardized/legal/Quy-dinh-liem-chinh-hoc-thuat.md",
+    "evidence_keywords": ["Phòng Khoa học Công nghệ", "Hợp tác phát triển", "Phòng Đào tạo", "đầu mối", "KHCN"]
+  },
+  {
+    "id": "integrity_004",
+    "category": "academic_integrity",
+    "question": "Hội đồng xử lý vi phạm liêm chính học thuật có cơ cấu bao nhiêu người và gồm những vai trò nào?",
+    "expected_answer": "Hội đồng xử lý vi phạm liêm chính học thuật có từ 05 đến 07 người, gồm Chủ tịch, Thư ký và các Ủy viên; trong đó có 01 đại diện của phòng chức năng là đầu mối tiếp nhận và xử lý vụ việc và 01 đại diện của Phòng Thanh tra & Pháp chế.",
+    "expected_context": "Điều 15 Hội đồng xử lý vi phạm liêm chính học thuật, mục tiêu chuẩn và cơ cấu hội đồng.",
+    "expected_source": "data/standardized/legal/Quy-dinh-liem-chinh-hoc-thuat.md",
+    "evidence_keywords": ["05 đến 07 người", "Chủ tịch", "Thư ký", "Ủy viên", "Phòng Thanh tra & Pháp chế"]
+  },
+  {
+    "id": "news_001",
+    "category": "news",
+    "question": "Chương trình trao đổi Hamburg 2026 diễn ra khi nào, với trường đối tác nào và ai đồng hành hướng dẫn đoàn?",
+    "expected_answer": "Chương trình Hamburg 2026 diễn ra từ ngày 04/06 đến 21/06/2026. Đoàn học sinh Trường THPT Chuyên Ngoại ngữ tham gia trao đổi với trường Albrecht-Thaer-Gymnasium tại Hamburg, CHLB Đức, và được hai cô giáo Đỗ Cẩm Vân, Vũ Thanh Thảo đồng hành hướng dẫn.",
+    "expected_context": "Bài viết HAMBURG 2026 về hành trình trao đổi văn hóa và học tập của học sinh THPT Chuyên Ngoại ngữ.",
+    "expected_source": "data/standardized/news/article_01.md",
+    "evidence_keywords": ["04/06", "21/06/2026", "Albrecht-Thaer-Gymnasium", "Hamburg", "Đỗ Cẩm Vân", "Vũ Thanh Thảo"]
+  },
+  {
+    "id": "news_002",
+    "category": "news",
+    "question": "Trong chương trình trải nghiệm học tập quốc tế tại Hàn Quốc, đoàn học sinh Việt Nam tham gia khi nào và do ai dẫn đoàn?",
+    "expected_answer": "Đoàn tham gia chương trình từ ngày 20 đến 26/6/2026. Đoàn gồm 10 học sinh Trường THPT Chuyên Ngoại ngữ và 1 học sinh Trường THPT Khoa học Giáo dục, ĐHQG Hà Nội, do cô giáo Hán Thu Phương dẫn đoàn.",
+    "expected_context": "Bài viết Học sinh Chuyên Ngoại ngữ trải nghiệm môi trường học tập quốc tế tại Hàn Quốc.",
+    "expected_source": "data/standardized/news/article_02.md",
+    "evidence_keywords": ["20 đến 26/6/2026", "10 học sinh", "1 học sinh", "THPT Khoa học Giáo dục", "Hán Thu Phương"]
+  },
+  {
+    "id": "news_003",
+    "category": "news",
+    "question": "Lễ tri ân Trạm ký ức K55 diễn ra khi nào và có bao nhiêu học sinh K55 tham gia?",
+    "expected_answer": "Lễ tri ân Trạm ký ức K55 diễn ra tối 26/5/2026 tại Trường THPT Chuyên Ngoại ngữ. Chương trình có sự góp mặt của giáo viên chủ nhiệm, giáo viên bộ môn, phụ huynh và 704 học sinh K55.",
+    "expected_context": "Bài viết Trạm ký ức K55 - Thành phố của những vì sao.",
+    "expected_source": "data/standardized/news/article_05.md",
+    "evidence_keywords": ["26/5/2026", "Trạm ký ức K55", "704 học sinh K55", "Trường THPT chuyên Ngoại ngữ"]
   }
 ]
