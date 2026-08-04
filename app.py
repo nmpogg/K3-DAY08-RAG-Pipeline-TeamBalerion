@@ -105,22 +105,26 @@ def render_sources(sources: list[dict[str, Any]]) -> None:
             st.code(content[:900] + ("..." if len(content) > 900 else ""), language="text")
 
 
-def answer_query(query: str, top_k: int, use_history: bool) -> dict[str, Any]:
+def answer_query(query: str, top_k: int, use_history: bool, temperature: float, status_container) -> dict[str, Any]:
     from src.task10_generation import generate_with_citation
 
     effective_query = build_query_with_history(query) if use_history else query
-    return generate_with_citation(effective_query, top_k=top_k)
+    
+    def log_cb(msg: str):
+        status_container.write(f"🔄 {msg}")
+        
+    return generate_with_citation(
+        effective_query, 
+        top_k=top_k, 
+        temperature=temperature,
+        log_cb=log_cb
+    )
 
 
-def render_sidebar() -> tuple[int, bool]:
+def render_sidebar() -> tuple[int, bool, float]:
     with st.sidebar:
-<<<<<<< HEAD
         st.title("University Services RAG")
         st.caption("Chatbot hỏi đáp về học phí, học bổng, chỗ ở, thư viện và đăng ký học phần.")
-=======
-        st.title("Chatbot RAG Dịch Vụ Đại Học")
-        st.caption("Hỏi đáp về học phí, học bổng, chỗ ở, thư viện và đăng ký học phần.")
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
 
         st.divider()
         st.subheader("Câu hỏi gợi ý")
@@ -130,13 +134,9 @@ def render_sidebar() -> tuple[int, bool]:
 
         st.divider()
         st.subheader("Thiết lập")
-<<<<<<< HEAD
-        top_k = st.slider("Số chunks đưa vào LLM", min_value=1, max_value=10, value=5)
-        use_history = st.toggle("Dùng lịch sử hội thoại cho follow-up", value=True)
-=======
         top_k = st.slider("Số đoạn tài liệu đưa vào LLM", min_value=1, max_value=10, value=5)
+        temperature = st.slider("Độ sáng tạo (Temperature)", min_value=0.0, max_value=1.0, value=0.3, step=0.1)
         use_history = st.toggle("Dùng lịch sử hội thoại cho câu hỏi tiếp nối", value=True)
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
 
         provider, model = llm_status()
         st.caption(f"LLM: {provider}")
@@ -148,9 +148,9 @@ def render_sidebar() -> tuple[int, bool]:
             st.rerun()
 
         st.divider()
-        st.caption("Pipeline: Task 9 truy xuất tài liệu -> Task 10 sinh câu trả lời có citation")
+        st.caption("Pipeline: Task 9 retrieval -> Task 10 generation with citation")
 
-    return top_k, use_history
+    return top_k, use_history, temperature
 
 
 def render_history() -> None:
@@ -169,13 +169,9 @@ def render_history() -> None:
 
 def main() -> None:
     init_state()
-    top_k, use_history = render_sidebar()
+    top_k, use_history, temperature = render_sidebar()
 
-<<<<<<< HEAD
-    st.title("University Services RAG Chatbot")
-=======
     st.title("Chatbot RAG Dịch Vụ Đại Học")
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
     st.caption("Hỏi đáp dựa trên tài liệu chính sách và dịch vụ đại học, có citation và nguồn tham khảo.")
 
     render_history()
@@ -193,13 +189,9 @@ def main() -> None:
         st.markdown(query)
 
     with st.chat_message("assistant"):
-<<<<<<< HEAD
-        with st.spinner("Đang truy vấn tài liệu và sinh câu trả lời..."):
-=======
-        with st.spinner("Đang truy xuất tài liệu và sinh câu trả lời..."):
->>>>>>> 65d12cf37f84f7d8fc3848e1352d0675a12d86a9
+        with st.status("Đang truy vấn tài liệu và sinh câu trả lời...", expanded=True) as status:
             try:
-                response = answer_query(query, top_k=top_k, use_history=use_history)
+                response = answer_query(query, top_k=top_k, use_history=use_history, temperature=temperature, status_container=status)
                 answer = response.get("answer") or "Không có câu trả lời."
                 sources = response.get("sources", [])
                 meta = {
@@ -207,10 +199,12 @@ def main() -> None:
                     "llm_provider": response.get("llm_provider", "none"),
                     "llm_model": response.get("llm_model", "none"),
                 }
+                status.update(label="Hoàn tất xử lý!", state="complete", expanded=False)
             except Exception as exc:
                 answer = f"Lỗi khi chạy chatbot: {exc}"
                 sources = []
                 meta = {"retrieval_source": "error", "llm_provider": "none", "llm_model": "none"}
+                status.update(label="Đã xảy ra lỗi!", state="error")
 
         st.markdown(answer)
         render_sources(sources)
