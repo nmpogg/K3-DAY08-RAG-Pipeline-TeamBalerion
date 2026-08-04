@@ -35,6 +35,14 @@ def _get_cross_encoder():
     """Load cross-encoder model một lần, cache để tái sử dụng."""
     global _cross_encoder_model
     if _cross_encoder_model is None:
+        import os
+        os.environ["OMP_NUM_THREADS"] = "1"
+        os.environ["MKL_NUM_THREADS"] = "1"
+        try:
+            import torch
+            torch.set_num_threads(1)
+        except Exception:
+            pass
         from sentence_transformers import CrossEncoder
         _cross_encoder_model = CrossEncoder(
             CROSS_ENCODER_MODEL,

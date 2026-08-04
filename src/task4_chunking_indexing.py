@@ -70,6 +70,14 @@ def get_embedding_model():
     """Trả về SentenceTransformer instance (singleton, cached)."""
     global _embedding_model
     if _embedding_model is None:
+        import os
+        os.environ["OMP_NUM_THREADS"] = "1"
+        os.environ["MKL_NUM_THREADS"] = "1"
+        try:
+            import torch
+            torch.set_num_threads(1)
+        except Exception:
+            pass
         from sentence_transformers import SentenceTransformer
         _embedding_model = SentenceTransformer(EMBEDDING_MODEL)
     return _embedding_model

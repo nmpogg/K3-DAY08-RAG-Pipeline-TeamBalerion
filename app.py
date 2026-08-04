@@ -7,6 +7,7 @@ Run:
 
 from __future__ import annotations
 
+import io
 import os
 import sys
 from pathlib import Path
@@ -14,8 +15,21 @@ from typing import Any
 
 # Fix PyTorch/OpenMP hard crash on Windows in Streamlit
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
-# Fix HuggingFace Tokenizers thread crash
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["VECLIB_MAXIMUM_THREADS"] = "1"
+os.environ["NUMEXPR_NUM_THREADS"] = "1"
+os.environ["DISABLE_TQDM"] = "1"
+os.environ["HF_HUB_DISABLE_SYMLINKS_WARNING"] = "1"
+os.environ["TRANSFORMERS_NO_ADVISORY_WARNINGS"] = "1"
+
+try:
+    import torch
+    torch.set_num_threads(1)
+except Exception:
+    pass
 
 import streamlit as st
 from dotenv import load_dotenv
@@ -23,8 +37,41 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
+def warmup_models() -> None:
+    """Pre-load RAG models into global singletons with stdout/stderr redirected."""
+    old_stdout = sys.stdout
+    old_stderr = sys.stderr
+    sys.stdout = io.StringIO()
+    sys.stderr = io.StringIO()
+    try:
+        from src.task4_chunking_indexing import get_embedding_model, get_collection
+        from src.task6_lexical_search import init_corpus_and_index
+        from src.task7_reranking import _get_cross_encoder
+
+        try:
+            import torch
+            torch.set_num_threads(1)
+        except Exception:
+            pass
+
+        get_embedding_model()
+        _get_cross_encoder()
+        try:
+            get_collection()
+        except Exception:
+            pass
+        init_corpus_and_index()
+    except Exception:
+        pass
+    finally:
+        sys.stdout = old_stdout
+        sys.stderr = old_stderr
+
+
 PROJECT_ROOT = Path(__file__).parent
 sys.path.insert(0, str(PROJECT_ROOT))
+
 
 
 st.set_page_config(
@@ -132,7 +179,10 @@ def answer_query(
     effective_query = build_query_with_history(query) if use_history else query
     
     def log_cb(msg: str):
-        status_container.write(f"🔄 {msg}")
+        try:
+            status_container.write(f"🔄 {msg}")
+        except Exception:
+            pass
         
     return generate_with_citation(
         effective_query, 
@@ -145,7 +195,7 @@ def answer_query(
     )
 
 
-def render_sidebar() -> tuple[int, bool, float]:
+def render_sidebar() -> tuple[int, bool, float, bool, bool, bool]:
     with st.sidebar:
         st.title("University Services RAG")
         st.caption("Chatbot hỏi đáp về học phí, học bổng, chỗ ở, thư viện và đăng ký học phần.")
@@ -199,6 +249,11 @@ def render_history() -> None:
 
 def main() -> None:
     init_state()
+    if "rag_warmed_up" not in st.session_state:
+        with st.spinner("Đang nạp mô hình RAG vào bộ nhớ..."):
+            warmup_models()
+        st.session_state.rag_warmed_up = True
+
     top_k, use_history, temperature, use_semantic, use_lexical, use_reranking = render_sidebar()
 
     st.title("Chatbot RAG Dịch Vụ Đại Học")
